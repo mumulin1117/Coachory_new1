@@ -1,0 +1,1520 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		26FB84987CFFD20C5EE3572256C80B04 /* AdjustSignature */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = A8CA68AE9AC9164A2A8258B9F03870E4 /* Build configuration list for PBXAggregateTarget "AdjustSignature" */;
+			buildPhases = (
+				341F8EC8772DE845EFC4646E633D7D6F /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+			);
+			name = AdjustSignature;
+		};
+		28907903AF6DD0AD321D92CD660E7E23 /* FBSDKCoreKit */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = C320C79E1F381838923FC2BF4FAB74A1 /* Build configuration list for PBXAggregateTarget "FBSDKCoreKit" */;
+			buildPhases = (
+				C05801FB1115AB56CF9E73BB6786A73A /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				AF92BF89ECC7AA9A0E5DA490A776683B /* PBXTargetDependency */,
+				BE2E8D2DC1C2488A62A493EAD0558F4B /* PBXTargetDependency */,
+			);
+			name = FBSDKCoreKit;
+		};
+		479BDBD165CD08E2159181E58CD2078F /* FBAEMKit */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 442545805DAF10650DBA7C00DEAAD47B /* Build configuration list for PBXAggregateTarget "FBAEMKit" */;
+			buildPhases = (
+				A261CEA870C48433C3575F1CCC2BB166 /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				625462C2A65BEF937702E739158A39FD /* PBXTargetDependency */,
+			);
+			name = FBAEMKit;
+		};
+		8EA62FEAB23070050EFD4D4508D659E5 /* FBSDKCoreKit_Basics */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 4B5CAE583C36C047AA49CA1432682FCA /* Build configuration list for PBXAggregateTarget "FBSDKCoreKit_Basics" */;
+			buildPhases = (
+				90975B19982946354B262040A32178DD /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+			);
+			name = FBSDKCoreKit_Basics;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		02051F3BD1D374343637443253A53889 /* ADJEventMetadata.h in Headers */ = {isa = PBXBuildFile; fileRef = 898930CC02947BC8E46163ED2C5EDB9B /* ADJEventMetadata.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		0514CE6AA094826FCB374E7D7DB4C6BC /* ADJOdmManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8145CEFC9BF1B3BDD4AE4A5F2715D563 /* ADJOdmManager.m */; };
+		085D3FA1771B999E0D2488BEB847D9B1 /* ADJGlobalParameters.m in Sources */ = {isa = PBXBuildFile; fileRef = FFA79ADE57CB316F2D8E86F7FC6E6BC3 /* ADJGlobalParameters.m */; };
+		097385E501FBA641CAC53FED6C2BA2B6 /* AdjustSdk.h in Headers */ = {isa = PBXBuildFile; fileRef = D0C2F8157ACD9171B42E240F84F62DBA /* AdjustSdk.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		0B5ABA5880CE35CAAA8B822CE88E80B0 /* Adjust.m in Sources */ = {isa = PBXBuildFile; fileRef = E8F13098D942613B497C7147A2DC664D /* Adjust.m */; };
+		155C17295C02055BCB6A08B31FFE344A /* ADJThirdPartySharing.m in Sources */ = {isa = PBXBuildFile; fileRef = 8E2A5B55814CC0299302068C437C0B4E /* ADJThirdPartySharing.m */; };
+		165A493EC31F1B142C490F1DE850CD57 /* ADJPurchaseVerificationHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = A69EDBD366C896D53F3F6C0159E6D5DE /* ADJPurchaseVerificationHandler.m */; };
+		1E1A312CF48435E4CDCE1F65264879AB /* ADJRequestHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 4BC13644B56F636E8F237318E79C80F2 /* ADJRequestHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		21566CF2B126E488BB99A7ECD79EB2D5 /* ADJAdditions.h in Headers */ = {isa = PBXBuildFile; fileRef = 169357D55ECB014ABA171CCB71210AA4 /* ADJAdditions.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		249BF5C637549F951A26FBBFD0EDD54F /* Adjust.h in Headers */ = {isa = PBXBuildFile; fileRef = 6BEC41AD92C007BD7CD338AEA3E3C16B /* Adjust.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		276F7226495F60577C1407CE33CE261D /* ADJAppStoreSubscription.m in Sources */ = {isa = PBXBuildFile; fileRef = A5F7645F71E32C834339CC264935F0D1 /* ADJAppStoreSubscription.m */; };
+		2946F2BDA33BD56AD885819433FBEE2B /* ADJSKAdNetwork.h in Headers */ = {isa = PBXBuildFile; fileRef = FC2E3FE8CD31C28305C05F9F12326212 /* ADJSKAdNetwork.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2A21A9DE9042D7FF293B6D5B5EBCF52A /* ADJStoreInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 5451CBFC76FE3FDAB659B921B57A3A54 /* ADJStoreInfo.m */; };
+		2AB3AEB011F4D8F29CC2B75FAD839350 /* ADJUrlStrategy.h in Headers */ = {isa = PBXBuildFile; fileRef = DF8D43CDA7C0AB053CF63AA365FFC156 /* ADJUrlStrategy.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2FBA7111369599992926379CD23E2695 /* ADJAppStoreSubscription.h in Headers */ = {isa = PBXBuildFile; fileRef = B66E1BD40129B3C69245EED232948586 /* ADJAppStoreSubscription.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3268AAF361CF176C322CAD6A2DF7B722 /* ADJConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = 4D64EDA0C127C50D57185A8E2E7AFAE4 /* ADJConfig.m */; };
+		34BE4C45A92931584FA2ACDA62CEA9C3 /* ADJEventFailure.m in Sources */ = {isa = PBXBuildFile; fileRef = 3064BC080DA86AA194E9BFE01E695616 /* ADJEventFailure.m */; };
+		3E5474BD3BE61F6AC69B85F1BD1F9B0A /* Adjust-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D44B5DF96FD52B8B732C00452B97C4C8 /* Adjust-dummy.m */; };
+		41C7A4AEFD2EB4FDF2B293B3CDB42B74 /* ADJLogger.h in Headers */ = {isa = PBXBuildFile; fileRef = CCBDD1E08609D3586DE0291303722F4E /* ADJLogger.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		44E8AFAA27AC45C2F6D0C27E97E88169 /* ADJTimerOnce.h in Headers */ = {isa = PBXBuildFile; fileRef = E92FE1442344AA5B849D5B6195385C7D /* ADJTimerOnce.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4850FFF452D747071F83F8EB2331C986 /* ADJBackoffStrategy.m in Sources */ = {isa = PBXBuildFile; fileRef = 5D13B243D77CE04F5584602411839AC5 /* ADJBackoffStrategy.m */; };
+		4A6AC69729D4760BB73E9FBF9585CBF4 /* ADJAdRevenue.h in Headers */ = {isa = PBXBuildFile; fileRef = 447D7FC6E3E9CA7DEF66A540B2AB8D83 /* ADJAdRevenue.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4B42BD38B428057DBE05EAA27F0F0596 /* ADJLinkResolution.m in Sources */ = {isa = PBXBuildFile; fileRef = 40FEA97A41F999E7E06570FF27BB66C6 /* ADJLinkResolution.m */; };
+		4D4488BCA10F231F912B827E67BE00FF /* ADJSessionFailure.m in Sources */ = {isa = PBXBuildFile; fileRef = 57BE17AE2AA62B7339498C657CDE8F65 /* ADJSessionFailure.m */; };
+		50BD577448F2D5682FF07B33B4F016E6 /* ADJAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = B0D14A36049EAAAB2969433063F0746A /* ADJAdditions.m */; };
+		530C37A6E165162F204A044A96CBACC4 /* ADJAttributionHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F693EC9FA86EAF52D6A5A94C15362F4 /* ADJAttributionHandler.m */; };
+		54AF3DFB2DBBBCEA2FEF7FE44D8D2304 /* ADJSKAdNetwork.m in Sources */ = {isa = PBXBuildFile; fileRef = B542D07C0AB454E5D23FC182BAE77F20 /* ADJSKAdNetwork.m */; };
+		5A9FDEC8157F16C0AF02335A8C7AB729 /* ADJSessionSuccess.m in Sources */ = {isa = PBXBuildFile; fileRef = 04343F9F0EBE0E81C0887E6249B1CB81 /* ADJSessionSuccess.m */; };
+		5AFFA6FB0F5FD4CE2064A3F66CA06150 /* ADJUrlStrategy.m in Sources */ = {isa = PBXBuildFile; fileRef = A8D65C05A25E57A24C60EAD404C38F36 /* ADJUrlStrategy.m */; };
+		5BB6E547E2A77A10BC3FD3C975E149F2 /* ADJSdkClickHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = D8482A0D9397C77C9A43604E0961C841 /* ADJSdkClickHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5C2ED7F88F94231D0C36224BEC228104 /* ADJEvent.h in Headers */ = {isa = PBXBuildFile; fileRef = E94B981C09D18E3B3376069EA1BD9FB8 /* ADJEvent.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5EA5B999493D470716060307FB4C4F02 /* ADJStoreInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 6DC2609FDDB6CA9C6FA2273BEFAA0D40 /* ADJStoreInfo.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		617E7386F704EBEC40E4AC5ED4DBDE42 /* ADJEventSuccess.h in Headers */ = {isa = PBXBuildFile; fileRef = 346456A2E8154274707F11B3DE284BB4 /* ADJEventSuccess.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		638C702612F68E90F25B689AF6CA5AB2 /* ADJAdjustFactory.h in Headers */ = {isa = PBXBuildFile; fileRef = D64CA1232E8570647E7FB6FD2C79E1D7 /* ADJAdjustFactory.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		65A1E6B9132F4962368CCEECA8591E0E /* ADJPurchaseVerificationHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = F0A86D339CD39C30DD0B2EF92489B382 /* ADJPurchaseVerificationHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		68AC877FC7B7CEA986815F101D43392E /* ADJPackageBuilder.h in Headers */ = {isa = PBXBuildFile; fileRef = 22226E3D6F7C7CE30B965F255908B53E /* ADJPackageBuilder.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6C21CB184D370FA59C71900513B61D00 /* ADJAppStorePurchase.h in Headers */ = {isa = PBXBuildFile; fileRef = A412CF75CFF5CE08D6FCD3E70BDFC380 /* ADJAppStorePurchase.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6DF579F824411726B206750293F3EC48 /* ADJActivityKind.h in Headers */ = {isa = PBXBuildFile; fileRef = 0C445171CBCA736C486A167A4D0F9110 /* ADJActivityKind.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6E220E4F6AC8F59F85ED3ECD875C78AE /* ADJDeeplink.m in Sources */ = {isa = PBXBuildFile; fileRef = 07E8A46573C4F7B6D09811D3F2EFB304 /* ADJDeeplink.m */; };
+		6E448E0B9A9686BF63EB812E500222CF /* ADJTimerCycle.h in Headers */ = {isa = PBXBuildFile; fileRef = 64843A60DF4163903D14BE69B8E23430 /* ADJTimerCycle.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		75B38CC0A47AF99EB1A1F2096EE8885E /* ADJActivityPackage.h in Headers */ = {isa = PBXBuildFile; fileRef = 1E7131BC156D7BB95F11B0CBA6D9A102 /* ADJActivityPackage.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		77C4724B12BBF139E2A0B550BAE2BE18 /* ADJAppStorePurchase.m in Sources */ = {isa = PBXBuildFile; fileRef = DD267A45F8A5989E12C2BC547B17010F /* ADJAppStorePurchase.m */; };
+		7D9CAA9FA1BAA2A60470C01DDC46E7CB /* ADJDeeplink.h in Headers */ = {isa = PBXBuildFile; fileRef = F5CEDF9EA389178BE5015E6E0F63D36B /* ADJDeeplink.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		7E1D9466959523A81875C3C13C5CF89D /* ADJLinkResolution.h in Headers */ = {isa = PBXBuildFile; fileRef = 1701E9D86AFAF27C5460364902590E20 /* ADJLinkResolution.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		81EE8A15BB2D06A7F6ACDEB2E49BB95D /* ADJEventSuccess.m in Sources */ = {isa = PBXBuildFile; fileRef = 4BAD6A7B8145E7E5573D1DB99FB07264 /* ADJEventSuccess.m */; };
+		877CADEBE43D29FDCD600DC8FBE4C284 /* ADJUtil.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EBFEDC860E43D9B6DA914E6E490E200 /* ADJUtil.m */; };
+		89705E7409319EBED7A42D912775A76C /* ADJActivityPackage.m in Sources */ = {isa = PBXBuildFile; fileRef = E57CFA7C4D604598EF750355F9703CA6 /* ADJActivityPackage.m */; };
+		8C47149631F03CCD9E2CE48A6F2C01ED /* ADJOdmManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 6F1B235AB8BC32C5326B0836D7542F10 /* ADJOdmManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8CFD3E0BF4B527386CB5FA439BAF3932 /* ADJEventFailure.h in Headers */ = {isa = PBXBuildFile; fileRef = 122AEDD0D7CCF397D85B64267F4AF254 /* ADJEventFailure.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8E50EB781D2E39B5AC6F5BBD253011BF /* ADJResponseData.h in Headers */ = {isa = PBXBuildFile; fileRef = A68CA10E0175B2D4A5DDDBF3872F7061 /* ADJResponseData.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8FC291C8EF148D2C723A25C9383CF675 /* ADJBackoffStrategy.h in Headers */ = {isa = PBXBuildFile; fileRef = 98488D13A1CC0AD2922851A59497F641 /* ADJBackoffStrategy.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		90CF8AEEA4CCEE4367327456ED224B9F /* ADJPurchaseVerificationResult.h in Headers */ = {isa = PBXBuildFile; fileRef = CC2E4BF7A9FEEE9D41051AC89995F42F /* ADJPurchaseVerificationResult.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		940A9A252421FBE95C370F5808242D44 /* ADJActivityKind.m in Sources */ = {isa = PBXBuildFile; fileRef = 24D8382E3DABAE5FAE97D101188DB428 /* ADJActivityKind.m */; };
+		9943D42183198CC0EC17B2822303A23C /* ADJAdjustFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 5B03911BD665F781A92E11C87536C292 /* ADJAdjustFactory.m */; };
+		9A84C01BA6E46509A7537F1A8A9A6419 /* ADJActivityHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 3EDA73ED00F1AA420D81949303C35FFD /* ADJActivityHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		9DBF05A25B5C87F9719CC56B1F50E332 /* ADJThirdPartySharing.h in Headers */ = {isa = PBXBuildFile; fileRef = 8837BE9DAF2985DD13B32A07B1CC380A /* ADJThirdPartySharing.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A28B3D5571FE79959506CFB576006B8B /* ADJSdkClickHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = 9C7C22CD15FCC8ADA17894C282ECFFC1 /* ADJSdkClickHandler.m */; };
+		A7A3C249A9A2BC4C76F7E0CA3A20E193 /* ADJActivityState.m in Sources */ = {isa = PBXBuildFile; fileRef = 674BBE19072848EE538D0A479AAA57FB /* ADJActivityState.m */; };
+		AB3505D163FEAE195CD99A4A45457DFB /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C4C763835E81D0F4665A86E667D1DF66 /* PrivacyInfo.xcprivacy */; };
+		AC20C3DAAED432250FF2EE12E678A867 /* ADJPackageHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = 24E61CD67929655E953954CF01DB369A /* ADJPackageHandler.m */; };
+		B167FA7FA7535E163ACBBF3C7B22E00A /* ADJResponseData.m in Sources */ = {isa = PBXBuildFile; fileRef = 3A5298BD7698C9E234CDE8EC598779E9 /* ADJResponseData.m */; };
+		B2C20C6357CDC13A41EFF332F2FFE9FD /* ADJUserDefaults.h in Headers */ = {isa = PBXBuildFile; fileRef = A2EBAC7139D276263FF52156940BCEF4 /* ADJUserDefaults.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B45F033E459A9C6E5B9E69D87CC82373 /* ADJAttribution.h in Headers */ = {isa = PBXBuildFile; fileRef = 777A42206CFF3C5F04EB28883A4393E8 /* ADJAttribution.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B9C4A87B34FCEFC7325779CE4CD0C6C5 /* ADJActivityHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = 3E0BECB15D6E9C142521419BE9A60AD9 /* ADJActivityHandler.m */; };
+		C0131C0A62F7CC85E030256C531DF757 /* ADJAttributionHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 843636A137775029F0700A39FC3F3790 /* ADJAttributionHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C14D90855616C174D78CC5525E799497 /* ADJPackageParams.h in Headers */ = {isa = PBXBuildFile; fileRef = 3C2B97FF5567ACA3761B43343D4FA9C7 /* ADJPackageParams.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C2D6EB6D554911D893A632C7235C78D0 /* ADJTimerCycle.m in Sources */ = {isa = PBXBuildFile; fileRef = 84F60052D4E74CE6AFB5F2152CDCF004 /* ADJTimerCycle.m */; };
+		C782ADED554A394BE9726EED4C4D302F /* ADJTimerOnce.m in Sources */ = {isa = PBXBuildFile; fileRef = 775AC553F992D74962FAF8FF1DF16479 /* ADJTimerOnce.m */; };
+		C886D6DFD586C52715481E78D1F63E6F /* Pods-Coachory-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1466C15B015E95D632B2EB3573897E1E /* Pods-Coachory-dummy.m */; };
+		C9CA56492476A34D8892F92E90F83867 /* ADJConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = F06D4A38FC2D1109F0EE220A3202955A /* ADJConfig.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D0B314E701234DF89FDCC0EAF5A7374F /* ADJSessionSuccess.h in Headers */ = {isa = PBXBuildFile; fileRef = D60E8019E1CCEB308A7FE2614300C00C /* ADJSessionSuccess.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D5230AF0F898E8C2472E31E9F09B9295 /* ADJPackageHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = CF9A1BB10815B041696AD591F7A91A71 /* ADJPackageHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		DAD6FD2E3E6CCA63570B1C552EA15227 /* ADJActivityState.h in Headers */ = {isa = PBXBuildFile; fileRef = 8FB2626B7DEE0CB4AD4B63E524694A03 /* ADJActivityState.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E120A65A8343A4959216F52A2956946A /* ADJLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = D8670DB72F9DA529E38D695528A65CCB /* ADJLogger.m */; };
+		E5A9F5E41104CBFC27F52F615C61A2A2 /* ADJUserDefaults.m in Sources */ = {isa = PBXBuildFile; fileRef = CDAAC874561D2874CC0319A0578C9750 /* ADJUserDefaults.m */; };
+		EA016084CC3D473E2CFA41B03AD38D94 /* ADJRequestHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = BE0344FDEA87F00E97BF4691708CE265 /* ADJRequestHandler.m */; };
+		EABBD7CB2962EDAD63D77F11B8BA354B /* ADJPackageParams.m in Sources */ = {isa = PBXBuildFile; fileRef = 6DA654745BA7F193814E39CB6398EBCB /* ADJPackageParams.m */; };
+		F35D8129F4167DA9E7EAE57708DFF9C2 /* ADJEventMetadata.m in Sources */ = {isa = PBXBuildFile; fileRef = 33F714574B573A44C6AB5BF19B44B900 /* ADJEventMetadata.m */; };
+		F470F2717345B9DAC58325FAD4ECCFA6 /* ADJAdRevenue.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C7767536925E2C24A871BE0D9281D99 /* ADJAdRevenue.m */; };
+		F4C8193C3D302EE0F961B2986577A4F7 /* ADJAttribution.m in Sources */ = {isa = PBXBuildFile; fileRef = D35AAFA79FEF88653BCA9F7A2EE4E7E8 /* ADJAttribution.m */; };
+		FA6C4CAAA9639CFDC311509CA7A82556 /* ADJUtil.h in Headers */ = {isa = PBXBuildFile; fileRef = 4BB179A903C406866099466F4A329866 /* ADJUtil.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		FBA36D80D4B6B48772B34479CB48D5C7 /* ADJPurchaseVerificationResult.m in Sources */ = {isa = PBXBuildFile; fileRef = D7AD9F7DB9AC8828DACECA912FE3FFA0 /* ADJPurchaseVerificationResult.m */; };
+		FC052E68B28BA01F6924262E8B44FDC6 /* ADJEvent.m in Sources */ = {isa = PBXBuildFile; fileRef = F770D5E60591983CD7C831B3B01526F2 /* ADJEvent.m */; };
+		FF0EC11362328627D559A29CDE70EF7A /* ADJSessionFailure.h in Headers */ = {isa = PBXBuildFile; fileRef = E4183A8F4E72E209B7A520590D8631C3 /* ADJSessionFailure.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		FF1B8B695ADC6FDA61945EC681161CA8 /* ADJPackageBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = 7048E472BBABDB51CAB85C948B3B00CE /* ADJPackageBuilder.m */; };
+		FF27C84501644F20A8BDDC8C2C6FC2B1 /* ADJGlobalParameters.h in Headers */ = {isa = PBXBuildFile; fileRef = F34F5AF1003197255A89683EC396FDC9 /* ADJGlobalParameters.h */; settings = {ATTRIBUTES = (Project, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0E5C210CD64969853607F1BA8D659BFA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 26FB84987CFFD20C5EE3572256C80B04;
+			remoteInfo = AdjustSignature;
+		};
+		1A97F68D92967FF64723D0C1CA1CEE5E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 479BDBD165CD08E2159181E58CD2078F;
+			remoteInfo = FBAEMKit;
+		};
+		636A42AA06508BF73B4038FB4A1E1DB5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 471352CEDDB3183F0E470F770197C032;
+			remoteInfo = "Adjust-Adjust";
+		};
+		6F646900FE022F9218E92729B6136F06 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 28907903AF6DD0AD321D92CD660E7E23;
+			remoteInfo = FBSDKCoreKit;
+		};
+		BA14F065A790C7B0EF545D0CDCA3EFC4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8EA62FEAB23070050EFD4D4508D659E5;
+			remoteInfo = FBSDKCoreKit_Basics;
+		};
+		C67481005A8ECE3D6104D515186D1B3C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 479BDBD165CD08E2159181E58CD2078F;
+			remoteInfo = FBAEMKit;
+		};
+		D48670554DBBEDDBE277F74F96E52F53 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7111F362EA0D14BECD8B96EA1EAA5F79;
+			remoteInfo = Adjust;
+		};
+		D4DCED3E50DD4884C3B126546953D667 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8EA62FEAB23070050EFD4D4508D659E5;
+			remoteInfo = FBSDKCoreKit_Basics;
+		};
+		D65DC2379E21384427ADDBF13B98B3DD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 26FB84987CFFD20C5EE3572256C80B04;
+			remoteInfo = AdjustSignature;
+		};
+		E245C51F22023D688051CE93297BBFC7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8EA62FEAB23070050EFD4D4508D659E5;
+			remoteInfo = FBSDKCoreKit_Basics;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04343F9F0EBE0E81C0887E6249B1CB81 /* ADJSessionSuccess.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJSessionSuccess.m; path = Adjust/ADJSessionSuccess.m; sourceTree = "<group>"; };
+		07E8A46573C4F7B6D09811D3F2EFB304 /* ADJDeeplink.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJDeeplink.m; path = Adjust/ADJDeeplink.m; sourceTree = "<group>"; };
+		0858D82332926EA1DD4E39102D830C64 /* AdjustSignature-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "AdjustSignature-xcframeworks.sh"; sourceTree = "<group>"; };
+		0C445171CBCA736C486A167A4D0F9110 /* ADJActivityKind.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJActivityKind.h; path = Adjust/Internal/ADJActivityKind.h; sourceTree = "<group>"; };
+		122AEDD0D7CCF397D85B64267F4AF254 /* ADJEventFailure.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJEventFailure.h; path = Adjust/ADJEventFailure.h; sourceTree = "<group>"; };
+		1466C15B015E95D632B2EB3573897E1E /* Pods-Coachory-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Coachory-dummy.m"; sourceTree = "<group>"; };
+		169357D55ECB014ABA171CCB71210AA4 /* ADJAdditions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJAdditions.h; path = Adjust/Internal/ADJAdditions.h; sourceTree = "<group>"; };
+		1701E9D86AFAF27C5460364902590E20 /* ADJLinkResolution.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJLinkResolution.h; path = Adjust/ADJLinkResolution.h; sourceTree = "<group>"; };
+		1E7131BC156D7BB95F11B0CBA6D9A102 /* ADJActivityPackage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJActivityPackage.h; path = Adjust/Internal/ADJActivityPackage.h; sourceTree = "<group>"; };
+		1EED3DE5FCD98A05D279430A7FC1EC39 /* AdjustSignature.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AdjustSignature.debug.xcconfig; sourceTree = "<group>"; };
+		215DF7C41CA6BF5D01618FE73FD8B5B5 /* FBSDKCoreKit_Basics.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = FBSDKCoreKit_Basics.xcframework; path = XCFrameworks/FBSDKCoreKit_Basics.xcframework; sourceTree = "<group>"; };
+		22226E3D6F7C7CE30B965F255908B53E /* ADJPackageBuilder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJPackageBuilder.h; path = Adjust/Internal/ADJPackageBuilder.h; sourceTree = "<group>"; };
+		24D8382E3DABAE5FAE97D101188DB428 /* ADJActivityKind.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJActivityKind.m; path = Adjust/Internal/ADJActivityKind.m; sourceTree = "<group>"; };
+		24E61CD67929655E953954CF01DB369A /* ADJPackageHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJPackageHandler.m; path = Adjust/Internal/ADJPackageHandler.m; sourceTree = "<group>"; };
+		3064BC080DA86AA194E9BFE01E695616 /* ADJEventFailure.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJEventFailure.m; path = Adjust/ADJEventFailure.m; sourceTree = "<group>"; };
+		33F714574B573A44C6AB5BF19B44B900 /* ADJEventMetadata.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJEventMetadata.m; path = Adjust/Internal/ADJEventMetadata.m; sourceTree = "<group>"; };
+		346456A2E8154274707F11B3DE284BB4 /* ADJEventSuccess.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJEventSuccess.h; path = Adjust/ADJEventSuccess.h; sourceTree = "<group>"; };
+		359B445568A36E257604F8EAD44F7AB7 /* Adjust.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Adjust.release.xcconfig; sourceTree = "<group>"; };
+		3A5298BD7698C9E234CDE8EC598779E9 /* ADJResponseData.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJResponseData.m; path = Adjust/Internal/ADJResponseData.m; sourceTree = "<group>"; };
+		3C2B97FF5567ACA3761B43343D4FA9C7 /* ADJPackageParams.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJPackageParams.h; path = Adjust/Internal/ADJPackageParams.h; sourceTree = "<group>"; };
+		3E0BECB15D6E9C142521419BE9A60AD9 /* ADJActivityHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJActivityHandler.m; path = Adjust/Internal/ADJActivityHandler.m; sourceTree = "<group>"; };
+		3EDA73ED00F1AA420D81949303C35FFD /* ADJActivityHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJActivityHandler.h; path = Adjust/Internal/ADJActivityHandler.h; sourceTree = "<group>"; };
+		3F693EC9FA86EAF52D6A5A94C15362F4 /* ADJAttributionHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJAttributionHandler.m; path = Adjust/Internal/ADJAttributionHandler.m; sourceTree = "<group>"; };
+		40FEA97A41F999E7E06570FF27BB66C6 /* ADJLinkResolution.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJLinkResolution.m; path = Adjust/ADJLinkResolution.m; sourceTree = "<group>"; };
+		428411591F81648A5AC1188568A31FB6 /* FBAEMKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBAEMKit.release.xcconfig; sourceTree = "<group>"; };
+		447D7FC6E3E9CA7DEF66A540B2AB8D83 /* ADJAdRevenue.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJAdRevenue.h; path = Adjust/ADJAdRevenue.h; sourceTree = "<group>"; };
+		4BAD6A7B8145E7E5573D1DB99FB07264 /* ADJEventSuccess.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJEventSuccess.m; path = Adjust/ADJEventSuccess.m; sourceTree = "<group>"; };
+		4BB179A903C406866099466F4A329866 /* ADJUtil.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJUtil.h; path = Adjust/Internal/ADJUtil.h; sourceTree = "<group>"; };
+		4BC13644B56F636E8F237318E79C80F2 /* ADJRequestHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJRequestHandler.h; path = Adjust/Internal/ADJRequestHandler.h; sourceTree = "<group>"; };
+		4C832F0F3CFB635F084248D90979C105 /* Adjust-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Adjust-prefix.pch"; sourceTree = "<group>"; };
+		4D64EDA0C127C50D57185A8E2E7AFAE4 /* ADJConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJConfig.m; path = Adjust/ADJConfig.m; sourceTree = "<group>"; };
+		4FA1AFFE2013B405CD16F929D548FAF1 /* Adjust.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Adjust.debug.xcconfig; sourceTree = "<group>"; };
+		5451CBFC76FE3FDAB659B921B57A3A54 /* ADJStoreInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJStoreInfo.m; path = Adjust/ADJStoreInfo.m; sourceTree = "<group>"; };
+		57BE17AE2AA62B7339498C657CDE8F65 /* ADJSessionFailure.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJSessionFailure.m; path = Adjust/ADJSessionFailure.m; sourceTree = "<group>"; };
+		5B03911BD665F781A92E11C87536C292 /* ADJAdjustFactory.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJAdjustFactory.m; path = Adjust/Internal/ADJAdjustFactory.m; sourceTree = "<group>"; };
+		5D13B243D77CE04F5584602411839AC5 /* ADJBackoffStrategy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJBackoffStrategy.m; path = Adjust/Internal/ADJBackoffStrategy.m; sourceTree = "<group>"; };
+		6164B7817D7B5EFADA66F622EAABF386 /* FBAEMKit-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "FBAEMKit-xcframeworks.sh"; sourceTree = "<group>"; };
+		62D2F49335965C21FA1FD2E9D12B5756 /* FBSDKCoreKit.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = FBSDKCoreKit.xcframework; path = XCFrameworks/FBSDKCoreKit.xcframework; sourceTree = "<group>"; };
+		64843A60DF4163903D14BE69B8E23430 /* ADJTimerCycle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJTimerCycle.h; path = Adjust/Internal/ADJTimerCycle.h; sourceTree = "<group>"; };
+		64EF9E546563F50F18A65DC6DBE91020 /* FBSDKCoreKit_Basics-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "FBSDKCoreKit_Basics-xcframeworks.sh"; sourceTree = "<group>"; };
+		674BBE19072848EE538D0A479AAA57FB /* ADJActivityState.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJActivityState.m; path = Adjust/Internal/ADJActivityState.m; sourceTree = "<group>"; };
+		69016AA588041EE7339A5DC180B8EBA7 /* Pods-Coachory-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Coachory-acknowledgements.markdown"; sourceTree = "<group>"; };
+		6BEC41AD92C007BD7CD338AEA3E3C16B /* Adjust.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Adjust.h; path = Adjust/Adjust.h; sourceTree = "<group>"; };
+		6DA654745BA7F193814E39CB6398EBCB /* ADJPackageParams.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJPackageParams.m; path = Adjust/Internal/ADJPackageParams.m; sourceTree = "<group>"; };
+		6DC2609FDDB6CA9C6FA2273BEFAA0D40 /* ADJStoreInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJStoreInfo.h; path = Adjust/ADJStoreInfo.h; sourceTree = "<group>"; };
+		6E1BDF2E3EC4C505F9A3E0683A0CD9FC /* Pods-Coachory-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Coachory-acknowledgements.plist"; sourceTree = "<group>"; };
+		6EBFEDC860E43D9B6DA914E6E490E200 /* ADJUtil.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJUtil.m; path = Adjust/Internal/ADJUtil.m; sourceTree = "<group>"; };
+		6F1B235AB8BC32C5326B0836D7542F10 /* ADJOdmManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJOdmManager.h; path = Adjust/Internal/ADJOdmManager.h; sourceTree = "<group>"; };
+		702C5E973533D65CF7C591F2F5A5306D /* FBSDKCoreKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBSDKCoreKit.release.xcconfig; sourceTree = "<group>"; };
+		7048E472BBABDB51CAB85C948B3B00CE /* ADJPackageBuilder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJPackageBuilder.m; path = Adjust/Internal/ADJPackageBuilder.m; sourceTree = "<group>"; };
+		71A6215EB8E2EEE8AA4FD5B9ABE54085 /* AdjustSigSdk.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = AdjustSigSdk.xcframework; sourceTree = "<group>"; };
+		775AC553F992D74962FAF8FF1DF16479 /* ADJTimerOnce.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJTimerOnce.m; path = Adjust/Internal/ADJTimerOnce.m; sourceTree = "<group>"; };
+		777A42206CFF3C5F04EB28883A4393E8 /* ADJAttribution.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJAttribution.h; path = Adjust/ADJAttribution.h; sourceTree = "<group>"; };
+		7C7767536925E2C24A871BE0D9281D99 /* ADJAdRevenue.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJAdRevenue.m; path = Adjust/ADJAdRevenue.m; sourceTree = "<group>"; };
+		7FF5C62DF1E2D492F272FD7D2A1EF4A3 /* Adjust */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = Adjust; path = libAdjust.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		8145CEFC9BF1B3BDD4AE4A5F2715D563 /* ADJOdmManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJOdmManager.m; path = Adjust/Internal/ADJOdmManager.m; sourceTree = "<group>"; };
+		843636A137775029F0700A39FC3F3790 /* ADJAttributionHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJAttributionHandler.h; path = Adjust/Internal/ADJAttributionHandler.h; sourceTree = "<group>"; };
+		84F60052D4E74CE6AFB5F2152CDCF004 /* ADJTimerCycle.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJTimerCycle.m; path = Adjust/Internal/ADJTimerCycle.m; sourceTree = "<group>"; };
+		8837BE9DAF2985DD13B32A07B1CC380A /* ADJThirdPartySharing.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJThirdPartySharing.h; path = Adjust/ADJThirdPartySharing.h; sourceTree = "<group>"; };
+		890DF3BC55D3F24F283B3F6A624CA9F4 /* Pods-Coachory */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-Coachory"; path = "libPods-Coachory.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		898930CC02947BC8E46163ED2C5EDB9B /* ADJEventMetadata.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJEventMetadata.h; path = Adjust/Internal/ADJEventMetadata.h; sourceTree = "<group>"; };
+		8AE3BA5C2A0B9E126508D7CC505C0EDD /* FBSDKCoreKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBSDKCoreKit.debug.xcconfig; sourceTree = "<group>"; };
+		8E2A5B55814CC0299302068C437C0B4E /* ADJThirdPartySharing.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJThirdPartySharing.m; path = Adjust/ADJThirdPartySharing.m; sourceTree = "<group>"; };
+		8FB2626B7DEE0CB4AD4B63E524694A03 /* ADJActivityState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJActivityState.h; path = Adjust/Internal/ADJActivityState.h; sourceTree = "<group>"; };
+		98488D13A1CC0AD2922851A59497F641 /* ADJBackoffStrategy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJBackoffStrategy.h; path = Adjust/Internal/ADJBackoffStrategy.h; sourceTree = "<group>"; };
+		9BF8367B3A03057CB85A0291170F510C /* ResourceBundle-Adjust-Adjust-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-Adjust-Adjust-Info.plist"; sourceTree = "<group>"; };
+		9C7C22CD15FCC8ADA17894C282ECFFC1 /* ADJSdkClickHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJSdkClickHandler.m; path = Adjust/Internal/ADJSdkClickHandler.m; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9FE9D680FE380AFEA14445D8B3D2452D /* FBAEMKit.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = FBAEMKit.xcframework; path = XCFrameworks/FBAEMKit.xcframework; sourceTree = "<group>"; };
+		A2EBAC7139D276263FF52156940BCEF4 /* ADJUserDefaults.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJUserDefaults.h; path = Adjust/Internal/ADJUserDefaults.h; sourceTree = "<group>"; };
+		A412CF75CFF5CE08D6FCD3E70BDFC380 /* ADJAppStorePurchase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJAppStorePurchase.h; path = Adjust/ADJAppStorePurchase.h; sourceTree = "<group>"; };
+		A5F7645F71E32C834339CC264935F0D1 /* ADJAppStoreSubscription.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJAppStoreSubscription.m; path = Adjust/ADJAppStoreSubscription.m; sourceTree = "<group>"; };
+		A68CA10E0175B2D4A5DDDBF3872F7061 /* ADJResponseData.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJResponseData.h; path = Adjust/Internal/ADJResponseData.h; sourceTree = "<group>"; };
+		A69EDBD366C896D53F3F6C0159E6D5DE /* ADJPurchaseVerificationHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJPurchaseVerificationHandler.m; path = Adjust/Internal/ADJPurchaseVerificationHandler.m; sourceTree = "<group>"; };
+		A8D65C05A25E57A24C60EAD404C38F36 /* ADJUrlStrategy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJUrlStrategy.m; path = Adjust/Internal/ADJUrlStrategy.m; sourceTree = "<group>"; };
+		AA405F321A5453EA26617338E9DE09D7 /* Pods-Coachory-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Coachory-resources.sh"; sourceTree = "<group>"; };
+		B0D14A36049EAAAB2969433063F0746A /* ADJAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJAdditions.m; path = Adjust/Internal/ADJAdditions.m; sourceTree = "<group>"; };
+		B0ED1BD6D37B38BC1541B799FE39782C /* Pods-Coachory.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Coachory.debug.xcconfig"; sourceTree = "<group>"; };
+		B23A84C7189B8A9A304623DE5E523061 /* FBAEMKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBAEMKit.debug.xcconfig; sourceTree = "<group>"; };
+		B542D07C0AB454E5D23FC182BAE77F20 /* ADJSKAdNetwork.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJSKAdNetwork.m; path = Adjust/Internal/ADJSKAdNetwork.m; sourceTree = "<group>"; };
+		B66E1BD40129B3C69245EED232948586 /* ADJAppStoreSubscription.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJAppStoreSubscription.h; path = Adjust/ADJAppStoreSubscription.h; sourceTree = "<group>"; };
+		B6C339432292171DF9AF35D79D97FF46 /* Adjust-Adjust */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "Adjust-Adjust"; path = Adjust.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE0344FDEA87F00E97BF4691708CE265 /* ADJRequestHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJRequestHandler.m; path = Adjust/Internal/ADJRequestHandler.m; sourceTree = "<group>"; };
+		C1A168FBB6035BE5556642A900175900 /* FBSDKCoreKit-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "FBSDKCoreKit-xcframeworks.sh"; sourceTree = "<group>"; };
+		C4C763835E81D0F4665A86E667D1DF66 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Adjust/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C6DDCE0F915604621BBABE722EDF61D1 /* FBSDKCoreKit_Basics.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBSDKCoreKit_Basics.release.xcconfig; sourceTree = "<group>"; };
+		CC2E4BF7A9FEEE9D41051AC89995F42F /* ADJPurchaseVerificationResult.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJPurchaseVerificationResult.h; path = Adjust/ADJPurchaseVerificationResult.h; sourceTree = "<group>"; };
+		CCBDD1E08609D3586DE0291303722F4E /* ADJLogger.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJLogger.h; path = Adjust/ADJLogger.h; sourceTree = "<group>"; };
+		CDAAC874561D2874CC0319A0578C9750 /* ADJUserDefaults.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJUserDefaults.m; path = Adjust/Internal/ADJUserDefaults.m; sourceTree = "<group>"; };
+		CF9A1BB10815B041696AD591F7A91A71 /* ADJPackageHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJPackageHandler.h; path = Adjust/Internal/ADJPackageHandler.h; sourceTree = "<group>"; };
+		D0C2F8157ACD9171B42E240F84F62DBA /* AdjustSdk.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AdjustSdk.h; path = UmbrellaHeaders/sdk/AdjustSdk.h; sourceTree = "<group>"; };
+		D35AAFA79FEF88653BCA9F7A2EE4E7E8 /* ADJAttribution.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJAttribution.m; path = Adjust/ADJAttribution.m; sourceTree = "<group>"; };
+		D44B5DF96FD52B8B732C00452B97C4C8 /* Adjust-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Adjust-dummy.m"; sourceTree = "<group>"; };
+		D60E8019E1CCEB308A7FE2614300C00C /* ADJSessionSuccess.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJSessionSuccess.h; path = Adjust/ADJSessionSuccess.h; sourceTree = "<group>"; };
+		D64CA1232E8570647E7FB6FD2C79E1D7 /* ADJAdjustFactory.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJAdjustFactory.h; path = Adjust/Internal/ADJAdjustFactory.h; sourceTree = "<group>"; };
+		D7AD9F7DB9AC8828DACECA912FE3FFA0 /* ADJPurchaseVerificationResult.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJPurchaseVerificationResult.m; path = Adjust/ADJPurchaseVerificationResult.m; sourceTree = "<group>"; };
+		D8482A0D9397C77C9A43604E0961C841 /* ADJSdkClickHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJSdkClickHandler.h; path = Adjust/Internal/ADJSdkClickHandler.h; sourceTree = "<group>"; };
+		D8670DB72F9DA529E38D695528A65CCB /* ADJLogger.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJLogger.m; path = Adjust/ADJLogger.m; sourceTree = "<group>"; };
+		DD267A45F8A5989E12C2BC547B17010F /* ADJAppStorePurchase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJAppStorePurchase.m; path = Adjust/ADJAppStorePurchase.m; sourceTree = "<group>"; };
+		DF8D43CDA7C0AB053CF63AA365FFC156 /* ADJUrlStrategy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJUrlStrategy.h; path = Adjust/Internal/ADJUrlStrategy.h; sourceTree = "<group>"; };
+		E402D82E913343BFD08242ED55A12687 /* AdjustSignature.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AdjustSignature.release.xcconfig; sourceTree = "<group>"; };
+		E4183A8F4E72E209B7A520590D8631C3 /* ADJSessionFailure.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJSessionFailure.h; path = Adjust/ADJSessionFailure.h; sourceTree = "<group>"; };
+		E57CFA7C4D604598EF750355F9703CA6 /* ADJActivityPackage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJActivityPackage.m; path = Adjust/Internal/ADJActivityPackage.m; sourceTree = "<group>"; };
+		E8F13098D942613B497C7147A2DC664D /* Adjust.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = Adjust.m; path = Adjust/Adjust.m; sourceTree = "<group>"; };
+		E92FE1442344AA5B849D5B6195385C7D /* ADJTimerOnce.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJTimerOnce.h; path = Adjust/Internal/ADJTimerOnce.h; sourceTree = "<group>"; };
+		E94B981C09D18E3B3376069EA1BD9FB8 /* ADJEvent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJEvent.h; path = Adjust/ADJEvent.h; sourceTree = "<group>"; };
+		EAFADDE70BAB20D5921383967A33C8A7 /* Pods-Coachory.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Coachory.release.xcconfig"; sourceTree = "<group>"; };
+		F06D4A38FC2D1109F0EE220A3202955A /* ADJConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJConfig.h; path = Adjust/ADJConfig.h; sourceTree = "<group>"; };
+		F0A86D339CD39C30DD0B2EF92489B382 /* ADJPurchaseVerificationHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJPurchaseVerificationHandler.h; path = Adjust/Internal/ADJPurchaseVerificationHandler.h; sourceTree = "<group>"; };
+		F26386F4C6637EA06940CC703E64B149 /* Pods-Coachory-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Coachory-frameworks.sh"; sourceTree = "<group>"; };
+		F34F5AF1003197255A89683EC396FDC9 /* ADJGlobalParameters.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJGlobalParameters.h; path = Adjust/Internal/ADJGlobalParameters.h; sourceTree = "<group>"; };
+		F38128B40E93C112B788BE19C6901AD3 /* FBSDKCoreKit_Basics.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBSDKCoreKit_Basics.debug.xcconfig; sourceTree = "<group>"; };
+		F5CEDF9EA389178BE5015E6E0F63D36B /* ADJDeeplink.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJDeeplink.h; path = Adjust/ADJDeeplink.h; sourceTree = "<group>"; };
+		F770D5E60591983CD7C831B3B01526F2 /* ADJEvent.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJEvent.m; path = Adjust/ADJEvent.m; sourceTree = "<group>"; };
+		FC2E3FE8CD31C28305C05F9F12326212 /* ADJSKAdNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ADJSKAdNetwork.h; path = Adjust/Internal/ADJSKAdNetwork.h; sourceTree = "<group>"; };
+		FFA79ADE57CB316F2D8E86F7FC6E6BC3 /* ADJGlobalParameters.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ADJGlobalParameters.m; path = Adjust/Internal/ADJGlobalParameters.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3269183EC4B993CD663775C71F999081 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE5FB9E5293C2EF88C4D8DAD333D653D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C79D2E155967E1514B62F8CE151A2008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1C124CB155E08429CE291223406626BB /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				C1A168FBB6035BE5556642A900175900 /* FBSDKCoreKit-xcframeworks.sh */,
+				8AE3BA5C2A0B9E126508D7CC505C0EDD /* FBSDKCoreKit.debug.xcconfig */,
+				702C5E973533D65CF7C591F2F5A5306D /* FBSDKCoreKit.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/FBSDKCoreKit";
+			sourceTree = "<group>";
+		};
+		1E159ABAF6816104EC3EF34F88D9EF8E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				62D2F49335965C21FA1FD2E9D12B5756 /* FBSDKCoreKit.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1FDDA5FDEDB9DAF4FDB0011F7FC134FA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C4C763835E81D0F4665A86E667D1DF66 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		2AD25AC707D3BB6AD9F824803D16F451 /* AdjustSignature */ = {
+			isa = PBXGroup;
+			children = (
+				3A97373786C65B7AB7F84DA227FD88CF /* Frameworks */,
+				DD22FE0F72B1523F9F2BB53AFA098244 /* Support Files */,
+			);
+			name = AdjustSignature;
+			path = AdjustSignature;
+			sourceTree = "<group>";
+		};
+		3A97373786C65B7AB7F84DA227FD88CF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				71A6215EB8E2EEE8AA4FD5B9ABE54085 /* AdjustSigSdk.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		45123F6805F2F95BD94BE1AD82FDB652 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				215DF7C41CA6BF5D01618FE73FD8B5B5 /* FBSDKCoreKit_Basics.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		491DD4AA263D3562ADF4A8715B147F0D /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				64EF9E546563F50F18A65DC6DBE91020 /* FBSDKCoreKit_Basics-xcframeworks.sh */,
+				F38128B40E93C112B788BE19C6901AD3 /* FBSDKCoreKit_Basics.debug.xcconfig */,
+				C6DDCE0F915604621BBABE722EDF61D1 /* FBSDKCoreKit_Basics.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/FBSDKCoreKit_Basics";
+			sourceTree = "<group>";
+		};
+		692B0A86DEDAF6AEEB8336CBF0AB4769 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9FE9D680FE380AFEA14445D8B3D2452D /* FBAEMKit.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A03573BF1018AB6F5F531EFA17FD11EB /* FBAEMKit */ = {
+			isa = PBXGroup;
+			children = (
+				692B0A86DEDAF6AEEB8336CBF0AB4769 /* Frameworks */,
+				DF27AACCF907E631BB8606648680A05A /* Support Files */,
+			);
+			name = FBAEMKit;
+			path = FBAEMKit;
+			sourceTree = "<group>";
+		};
+		A860FCAA5D5C3FFB8D664A8A63EC9131 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F3FB96E0413F4D09A9D0629D786E5173 /* Adjust */,
+				2AD25AC707D3BB6AD9F824803D16F451 /* AdjustSignature */,
+				A03573BF1018AB6F5F531EFA17FD11EB /* FBAEMKit */,
+				B5373FABCC0FA7FF6946F88D6253BB61 /* FBSDKCoreKit */,
+				D66ABE3F0A6DCCCC7A0D1D50FE8D8009 /* FBSDKCoreKit_Basics */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		B5373FABCC0FA7FF6946F88D6253BB61 /* FBSDKCoreKit */ = {
+			isa = PBXGroup;
+			children = (
+				1E159ABAF6816104EC3EF34F88D9EF8E /* Frameworks */,
+				1C124CB155E08429CE291223406626BB /* Support Files */,
+			);
+			name = FBSDKCoreKit;
+			path = FBSDKCoreKit;
+			sourceTree = "<group>";
+		};
+		C02029B9F3D87EE5DA2E39C0F00A1E55 /* Adjust */ = {
+			isa = PBXGroup;
+			children = (
+				3EDA73ED00F1AA420D81949303C35FFD /* ADJActivityHandler.h */,
+				3E0BECB15D6E9C142521419BE9A60AD9 /* ADJActivityHandler.m */,
+				0C445171CBCA736C486A167A4D0F9110 /* ADJActivityKind.h */,
+				24D8382E3DABAE5FAE97D101188DB428 /* ADJActivityKind.m */,
+				1E7131BC156D7BB95F11B0CBA6D9A102 /* ADJActivityPackage.h */,
+				E57CFA7C4D604598EF750355F9703CA6 /* ADJActivityPackage.m */,
+				8FB2626B7DEE0CB4AD4B63E524694A03 /* ADJActivityState.h */,
+				674BBE19072848EE538D0A479AAA57FB /* ADJActivityState.m */,
+				169357D55ECB014ABA171CCB71210AA4 /* ADJAdditions.h */,
+				B0D14A36049EAAAB2969433063F0746A /* ADJAdditions.m */,
+				D64CA1232E8570647E7FB6FD2C79E1D7 /* ADJAdjustFactory.h */,
+				5B03911BD665F781A92E11C87536C292 /* ADJAdjustFactory.m */,
+				447D7FC6E3E9CA7DEF66A540B2AB8D83 /* ADJAdRevenue.h */,
+				7C7767536925E2C24A871BE0D9281D99 /* ADJAdRevenue.m */,
+				A412CF75CFF5CE08D6FCD3E70BDFC380 /* ADJAppStorePurchase.h */,
+				DD267A45F8A5989E12C2BC547B17010F /* ADJAppStorePurchase.m */,
+				B66E1BD40129B3C69245EED232948586 /* ADJAppStoreSubscription.h */,
+				A5F7645F71E32C834339CC264935F0D1 /* ADJAppStoreSubscription.m */,
+				777A42206CFF3C5F04EB28883A4393E8 /* ADJAttribution.h */,
+				D35AAFA79FEF88653BCA9F7A2EE4E7E8 /* ADJAttribution.m */,
+				843636A137775029F0700A39FC3F3790 /* ADJAttributionHandler.h */,
+				3F693EC9FA86EAF52D6A5A94C15362F4 /* ADJAttributionHandler.m */,
+				98488D13A1CC0AD2922851A59497F641 /* ADJBackoffStrategy.h */,
+				5D13B243D77CE04F5584602411839AC5 /* ADJBackoffStrategy.m */,
+				F06D4A38FC2D1109F0EE220A3202955A /* ADJConfig.h */,
+				4D64EDA0C127C50D57185A8E2E7AFAE4 /* ADJConfig.m */,
+				F5CEDF9EA389178BE5015E6E0F63D36B /* ADJDeeplink.h */,
+				07E8A46573C4F7B6D09811D3F2EFB304 /* ADJDeeplink.m */,
+				E94B981C09D18E3B3376069EA1BD9FB8 /* ADJEvent.h */,
+				F770D5E60591983CD7C831B3B01526F2 /* ADJEvent.m */,
+				122AEDD0D7CCF397D85B64267F4AF254 /* ADJEventFailure.h */,
+				3064BC080DA86AA194E9BFE01E695616 /* ADJEventFailure.m */,
+				898930CC02947BC8E46163ED2C5EDB9B /* ADJEventMetadata.h */,
+				33F714574B573A44C6AB5BF19B44B900 /* ADJEventMetadata.m */,
+				346456A2E8154274707F11B3DE284BB4 /* ADJEventSuccess.h */,
+				4BAD6A7B8145E7E5573D1DB99FB07264 /* ADJEventSuccess.m */,
+				F34F5AF1003197255A89683EC396FDC9 /* ADJGlobalParameters.h */,
+				FFA79ADE57CB316F2D8E86F7FC6E6BC3 /* ADJGlobalParameters.m */,
+				1701E9D86AFAF27C5460364902590E20 /* ADJLinkResolution.h */,
+				40FEA97A41F999E7E06570FF27BB66C6 /* ADJLinkResolution.m */,
+				CCBDD1E08609D3586DE0291303722F4E /* ADJLogger.h */,
+				D8670DB72F9DA529E38D695528A65CCB /* ADJLogger.m */,
+				6F1B235AB8BC32C5326B0836D7542F10 /* ADJOdmManager.h */,
+				8145CEFC9BF1B3BDD4AE4A5F2715D563 /* ADJOdmManager.m */,
+				22226E3D6F7C7CE30B965F255908B53E /* ADJPackageBuilder.h */,
+				7048E472BBABDB51CAB85C948B3B00CE /* ADJPackageBuilder.m */,
+				CF9A1BB10815B041696AD591F7A91A71 /* ADJPackageHandler.h */,
+				24E61CD67929655E953954CF01DB369A /* ADJPackageHandler.m */,
+				3C2B97FF5567ACA3761B43343D4FA9C7 /* ADJPackageParams.h */,
+				6DA654745BA7F193814E39CB6398EBCB /* ADJPackageParams.m */,
+				F0A86D339CD39C30DD0B2EF92489B382 /* ADJPurchaseVerificationHandler.h */,
+				A69EDBD366C896D53F3F6C0159E6D5DE /* ADJPurchaseVerificationHandler.m */,
+				CC2E4BF7A9FEEE9D41051AC89995F42F /* ADJPurchaseVerificationResult.h */,
+				D7AD9F7DB9AC8828DACECA912FE3FFA0 /* ADJPurchaseVerificationResult.m */,
+				4BC13644B56F636E8F237318E79C80F2 /* ADJRequestHandler.h */,
+				BE0344FDEA87F00E97BF4691708CE265 /* ADJRequestHandler.m */,
+				A68CA10E0175B2D4A5DDDBF3872F7061 /* ADJResponseData.h */,
+				3A5298BD7698C9E234CDE8EC598779E9 /* ADJResponseData.m */,
+				D8482A0D9397C77C9A43604E0961C841 /* ADJSdkClickHandler.h */,
+				9C7C22CD15FCC8ADA17894C282ECFFC1 /* ADJSdkClickHandler.m */,
+				E4183A8F4E72E209B7A520590D8631C3 /* ADJSessionFailure.h */,
+				57BE17AE2AA62B7339498C657CDE8F65 /* ADJSessionFailure.m */,
+				D60E8019E1CCEB308A7FE2614300C00C /* ADJSessionSuccess.h */,
+				04343F9F0EBE0E81C0887E6249B1CB81 /* ADJSessionSuccess.m */,
+				FC2E3FE8CD31C28305C05F9F12326212 /* ADJSKAdNetwork.h */,
+				B542D07C0AB454E5D23FC182BAE77F20 /* ADJSKAdNetwork.m */,
+				6DC2609FDDB6CA9C6FA2273BEFAA0D40 /* ADJStoreInfo.h */,
+				5451CBFC76FE3FDAB659B921B57A3A54 /* ADJStoreInfo.m */,
+				8837BE9DAF2985DD13B32A07B1CC380A /* ADJThirdPartySharing.h */,
+				8E2A5B55814CC0299302068C437C0B4E /* ADJThirdPartySharing.m */,
+				64843A60DF4163903D14BE69B8E23430 /* ADJTimerCycle.h */,
+				84F60052D4E74CE6AFB5F2152CDCF004 /* ADJTimerCycle.m */,
+				E92FE1442344AA5B849D5B6195385C7D /* ADJTimerOnce.h */,
+				775AC553F992D74962FAF8FF1DF16479 /* ADJTimerOnce.m */,
+				DF8D43CDA7C0AB053CF63AA365FFC156 /* ADJUrlStrategy.h */,
+				A8D65C05A25E57A24C60EAD404C38F36 /* ADJUrlStrategy.m */,
+				A2EBAC7139D276263FF52156940BCEF4 /* ADJUserDefaults.h */,
+				CDAAC874561D2874CC0319A0578C9750 /* ADJUserDefaults.m */,
+				6BEC41AD92C007BD7CD338AEA3E3C16B /* Adjust.h */,
+				E8F13098D942613B497C7147A2DC664D /* Adjust.m */,
+				D0C2F8157ACD9171B42E240F84F62DBA /* AdjustSdk.h */,
+				4BB179A903C406866099466F4A329866 /* ADJUtil.h */,
+				6EBFEDC860E43D9B6DA914E6E490E200 /* ADJUtil.m */,
+				1FDDA5FDEDB9DAF4FDB0011F7FC134FA /* Resources */,
+			);
+			name = Adjust;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D89477F20FB1DE18A04690586D7808C4 /* Frameworks */,
+				A860FCAA5D5C3FFB8D664A8A63EC9131 /* Pods */,
+				DAA8F6690B73E3B6595225F185FD58D3 /* Products */,
+				F511E1BBBF8E930709B714B6F1CE5AEF /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D21B4114C640EF442C41F3005524A06B /* Pods-Coachory */ = {
+			isa = PBXGroup;
+			children = (
+				69016AA588041EE7339A5DC180B8EBA7 /* Pods-Coachory-acknowledgements.markdown */,
+				6E1BDF2E3EC4C505F9A3E0683A0CD9FC /* Pods-Coachory-acknowledgements.plist */,
+				1466C15B015E95D632B2EB3573897E1E /* Pods-Coachory-dummy.m */,
+				F26386F4C6637EA06940CC703E64B149 /* Pods-Coachory-frameworks.sh */,
+				AA405F321A5453EA26617338E9DE09D7 /* Pods-Coachory-resources.sh */,
+				B0ED1BD6D37B38BC1541B799FE39782C /* Pods-Coachory.debug.xcconfig */,
+				EAFADDE70BAB20D5921383967A33C8A7 /* Pods-Coachory.release.xcconfig */,
+			);
+			name = "Pods-Coachory";
+			path = "Target Support Files/Pods-Coachory";
+			sourceTree = "<group>";
+		};
+		D66ABE3F0A6DCCCC7A0D1D50FE8D8009 /* FBSDKCoreKit_Basics */ = {
+			isa = PBXGroup;
+			children = (
+				45123F6805F2F95BD94BE1AD82FDB652 /* Frameworks */,
+				491DD4AA263D3562ADF4A8715B147F0D /* Support Files */,
+			);
+			name = FBSDKCoreKit_Basics;
+			path = FBSDKCoreKit_Basics;
+			sourceTree = "<group>";
+		};
+		D89477F20FB1DE18A04690586D7808C4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DAA8F6690B73E3B6595225F185FD58D3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7FF5C62DF1E2D492F272FD7D2A1EF4A3 /* Adjust */,
+				B6C339432292171DF9AF35D79D97FF46 /* Adjust-Adjust */,
+				890DF3BC55D3F24F283B3F6A624CA9F4 /* Pods-Coachory */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD22FE0F72B1523F9F2BB53AFA098244 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				0858D82332926EA1DD4E39102D830C64 /* AdjustSignature-xcframeworks.sh */,
+				1EED3DE5FCD98A05D279430A7FC1EC39 /* AdjustSignature.debug.xcconfig */,
+				E402D82E913343BFD08242ED55A12687 /* AdjustSignature.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AdjustSignature";
+			sourceTree = "<group>";
+		};
+		DF27AACCF907E631BB8606648680A05A /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				6164B7817D7B5EFADA66F622EAABF386 /* FBAEMKit-xcframeworks.sh */,
+				B23A84C7189B8A9A304623DE5E523061 /* FBAEMKit.debug.xcconfig */,
+				428411591F81648A5AC1188568A31FB6 /* FBAEMKit.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/FBAEMKit";
+			sourceTree = "<group>";
+		};
+		EA36D76A09968F8556EB3C7121F998F1 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				D44B5DF96FD52B8B732C00452B97C4C8 /* Adjust-dummy.m */,
+				4C832F0F3CFB635F084248D90979C105 /* Adjust-prefix.pch */,
+				4FA1AFFE2013B405CD16F929D548FAF1 /* Adjust.debug.xcconfig */,
+				359B445568A36E257604F8EAD44F7AB7 /* Adjust.release.xcconfig */,
+				9BF8367B3A03057CB85A0291170F510C /* ResourceBundle-Adjust-Adjust-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Adjust";
+			sourceTree = "<group>";
+		};
+		F3FB96E0413F4D09A9D0629D786E5173 /* Adjust */ = {
+			isa = PBXGroup;
+			children = (
+				C02029B9F3D87EE5DA2E39C0F00A1E55 /* Adjust */,
+				EA36D76A09968F8556EB3C7121F998F1 /* Support Files */,
+			);
+			name = Adjust;
+			path = Adjust;
+			sourceTree = "<group>";
+		};
+		F511E1BBBF8E930709B714B6F1CE5AEF /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				D21B4114C640EF442C41F3005524A06B /* Pods-Coachory */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		25303E084AC6D6F82C29B344F16DCE85 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A84C01BA6E46509A7537F1A8A9A6419 /* ADJActivityHandler.h in Headers */,
+				6DF579F824411726B206750293F3EC48 /* ADJActivityKind.h in Headers */,
+				75B38CC0A47AF99EB1A1F2096EE8885E /* ADJActivityPackage.h in Headers */,
+				DAD6FD2E3E6CCA63570B1C552EA15227 /* ADJActivityState.h in Headers */,
+				21566CF2B126E488BB99A7ECD79EB2D5 /* ADJAdditions.h in Headers */,
+				638C702612F68E90F25B689AF6CA5AB2 /* ADJAdjustFactory.h in Headers */,
+				4A6AC69729D4760BB73E9FBF9585CBF4 /* ADJAdRevenue.h in Headers */,
+				6C21CB184D370FA59C71900513B61D00 /* ADJAppStorePurchase.h in Headers */,
+				2FBA7111369599992926379CD23E2695 /* ADJAppStoreSubscription.h in Headers */,
+				B45F033E459A9C6E5B9E69D87CC82373 /* ADJAttribution.h in Headers */,
+				C0131C0A62F7CC85E030256C531DF757 /* ADJAttributionHandler.h in Headers */,
+				8FC291C8EF148D2C723A25C9383CF675 /* ADJBackoffStrategy.h in Headers */,
+				C9CA56492476A34D8892F92E90F83867 /* ADJConfig.h in Headers */,
+				7D9CAA9FA1BAA2A60470C01DDC46E7CB /* ADJDeeplink.h in Headers */,
+				5C2ED7F88F94231D0C36224BEC228104 /* ADJEvent.h in Headers */,
+				8CFD3E0BF4B527386CB5FA439BAF3932 /* ADJEventFailure.h in Headers */,
+				02051F3BD1D374343637443253A53889 /* ADJEventMetadata.h in Headers */,
+				617E7386F704EBEC40E4AC5ED4DBDE42 /* ADJEventSuccess.h in Headers */,
+				FF27C84501644F20A8BDDC8C2C6FC2B1 /* ADJGlobalParameters.h in Headers */,
+				7E1D9466959523A81875C3C13C5CF89D /* ADJLinkResolution.h in Headers */,
+				41C7A4AEFD2EB4FDF2B293B3CDB42B74 /* ADJLogger.h in Headers */,
+				8C47149631F03CCD9E2CE48A6F2C01ED /* ADJOdmManager.h in Headers */,
+				68AC877FC7B7CEA986815F101D43392E /* ADJPackageBuilder.h in Headers */,
+				D5230AF0F898E8C2472E31E9F09B9295 /* ADJPackageHandler.h in Headers */,
+				C14D90855616C174D78CC5525E799497 /* ADJPackageParams.h in Headers */,
+				65A1E6B9132F4962368CCEECA8591E0E /* ADJPurchaseVerificationHandler.h in Headers */,
+				90CF8AEEA4CCEE4367327456ED224B9F /* ADJPurchaseVerificationResult.h in Headers */,
+				1E1A312CF48435E4CDCE1F65264879AB /* ADJRequestHandler.h in Headers */,
+				8E50EB781D2E39B5AC6F5BBD253011BF /* ADJResponseData.h in Headers */,
+				5BB6E547E2A77A10BC3FD3C975E149F2 /* ADJSdkClickHandler.h in Headers */,
+				FF0EC11362328627D559A29CDE70EF7A /* ADJSessionFailure.h in Headers */,
+				D0B314E701234DF89FDCC0EAF5A7374F /* ADJSessionSuccess.h in Headers */,
+				2946F2BDA33BD56AD885819433FBEE2B /* ADJSKAdNetwork.h in Headers */,
+				5EA5B999493D470716060307FB4C4F02 /* ADJStoreInfo.h in Headers */,
+				9DBF05A25B5C87F9719CC56B1F50E332 /* ADJThirdPartySharing.h in Headers */,
+				6E448E0B9A9686BF63EB812E500222CF /* ADJTimerCycle.h in Headers */,
+				44E8AFAA27AC45C2F6D0C27E97E88169 /* ADJTimerOnce.h in Headers */,
+				2AB3AEB011F4D8F29CC2B75FAD839350 /* ADJUrlStrategy.h in Headers */,
+				B2C20C6357CDC13A41EFF332F2FFE9FD /* ADJUserDefaults.h in Headers */,
+				249BF5C637549F951A26FBBFD0EDD54F /* Adjust.h in Headers */,
+				097385E501FBA641CAC53FED6C2BA2B6 /* AdjustSdk.h in Headers */,
+				FA6C4CAAA9639CFDC311509CA7A82556 /* ADJUtil.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95C48E6C18F735CC510BD8A4A059E5BE /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		3DEC33062EA5FFA02953F0C7E07C31E7 /* Pods-Coachory */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E8DB13D88FFAC9E34573B97AEC447BE0 /* Build configuration list for PBXNativeTarget "Pods-Coachory" */;
+			buildPhases = (
+				95C48E6C18F735CC510BD8A4A059E5BE /* Headers */,
+				918CF273E5AA715511DB9807743CBC55 /* Sources */,
+				C79D2E155967E1514B62F8CE151A2008 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D6F282BFCEE22837CA90D8F642BA0E5F /* PBXTargetDependency */,
+				D94778B63C9E75D75249DB1B023F5F36 /* PBXTargetDependency */,
+				94F592A5B524CDC895BB63C37EBEB10E /* PBXTargetDependency */,
+				17E22F57E445C54F9CBCFA5DE3B1B523 /* PBXTargetDependency */,
+				9FC6053EB99B42C1574869999BB28A3E /* PBXTargetDependency */,
+			);
+			name = "Pods-Coachory";
+			productName = "Pods-Coachory";
+			productReference = 890DF3BC55D3F24F283B3F6A624CA9F4 /* Pods-Coachory */;
+			productType = "com.apple.product-type.library.static";
+		};
+		471352CEDDB3183F0E470F770197C032 /* Adjust-Adjust */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C70BCBE0E9AC473A7B4D09252A75432 /* Build configuration list for PBXNativeTarget "Adjust-Adjust" */;
+			buildPhases = (
+				D551488659EF20931B4E005D39BBDCD4 /* Sources */,
+				AE5FB9E5293C2EF88C4D8DAD333D653D /* Frameworks */,
+				2EFE4C78BDCEFE2E1AE6E02E52DDF9C9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Adjust-Adjust";
+			productName = Adjust;
+			productReference = B6C339432292171DF9AF35D79D97FF46 /* Adjust-Adjust */;
+			productType = "com.apple.product-type.bundle";
+		};
+		7111F362EA0D14BECD8B96EA1EAA5F79 /* Adjust */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F729348B644B4672E86BC8C3C716D29D /* Build configuration list for PBXNativeTarget "Adjust" */;
+			buildPhases = (
+				25303E084AC6D6F82C29B344F16DCE85 /* Headers */,
+				E14EAF9A3486888E048279D796EC47ED /* Sources */,
+				3269183EC4B993CD663775C71F999081 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C493E02B517A492922B477F9EDFA2920 /* PBXTargetDependency */,
+				1D627A8270FC3BB341BE8EAD2F4CD33D /* PBXTargetDependency */,
+			);
+			name = Adjust;
+			productName = Adjust;
+			productReference = 7FF5C62DF1E2D492F272FD7D2A1EF4A3 /* Adjust */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DAA8F6690B73E3B6595225F185FD58D3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7111F362EA0D14BECD8B96EA1EAA5F79 /* Adjust */,
+				471352CEDDB3183F0E470F770197C032 /* Adjust-Adjust */,
+				26FB84987CFFD20C5EE3572256C80B04 /* AdjustSignature */,
+				479BDBD165CD08E2159181E58CD2078F /* FBAEMKit */,
+				28907903AF6DD0AD321D92CD660E7E23 /* FBSDKCoreKit */,
+				8EA62FEAB23070050EFD4D4508D659E5 /* FBSDKCoreKit_Basics */,
+				3DEC33062EA5FFA02953F0C7E07C31E7 /* Pods-Coachory */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2EFE4C78BDCEFE2E1AE6E02E52DDF9C9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB3505D163FEAE195CD99A4A45457DFB /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		341F8EC8772DE845EFC4646E633D7D6F /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/AdjustSignature/AdjustSignature-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/AdjustSignature/AdjustSignature-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/AdjustSignature/AdjustSignature-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		90975B19982946354B262040A32178DD /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/FBSDKCoreKit_Basics/FBSDKCoreKit_Basics-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/FBSDKCoreKit_Basics/FBSDKCoreKit_Basics-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/FBSDKCoreKit_Basics/FBSDKCoreKit_Basics-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A261CEA870C48433C3575F1CCC2BB166 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/FBAEMKit/FBAEMKit-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/FBAEMKit/FBAEMKit-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/FBAEMKit/FBAEMKit-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C05801FB1115AB56CF9E73BB6786A73A /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/FBSDKCoreKit/FBSDKCoreKit-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/FBSDKCoreKit/FBSDKCoreKit-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/FBSDKCoreKit/FBSDKCoreKit-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		918CF273E5AA715511DB9807743CBC55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C886D6DFD586C52715481E78D1F63E6F /* Pods-Coachory-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D551488659EF20931B4E005D39BBDCD4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E14EAF9A3486888E048279D796EC47ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9C4A87B34FCEFC7325779CE4CD0C6C5 /* ADJActivityHandler.m in Sources */,
+				940A9A252421FBE95C370F5808242D44 /* ADJActivityKind.m in Sources */,
+				89705E7409319EBED7A42D912775A76C /* ADJActivityPackage.m in Sources */,
+				A7A3C249A9A2BC4C76F7E0CA3A20E193 /* ADJActivityState.m in Sources */,
+				50BD577448F2D5682FF07B33B4F016E6 /* ADJAdditions.m in Sources */,
+				9943D42183198CC0EC17B2822303A23C /* ADJAdjustFactory.m in Sources */,
+				F470F2717345B9DAC58325FAD4ECCFA6 /* ADJAdRevenue.m in Sources */,
+				77C4724B12BBF139E2A0B550BAE2BE18 /* ADJAppStorePurchase.m in Sources */,
+				276F7226495F60577C1407CE33CE261D /* ADJAppStoreSubscription.m in Sources */,
+				F4C8193C3D302EE0F961B2986577A4F7 /* ADJAttribution.m in Sources */,
+				530C37A6E165162F204A044A96CBACC4 /* ADJAttributionHandler.m in Sources */,
+				4850FFF452D747071F83F8EB2331C986 /* ADJBackoffStrategy.m in Sources */,
+				3268AAF361CF176C322CAD6A2DF7B722 /* ADJConfig.m in Sources */,
+				6E220E4F6AC8F59F85ED3ECD875C78AE /* ADJDeeplink.m in Sources */,
+				FC052E68B28BA01F6924262E8B44FDC6 /* ADJEvent.m in Sources */,
+				34BE4C45A92931584FA2ACDA62CEA9C3 /* ADJEventFailure.m in Sources */,
+				F35D8129F4167DA9E7EAE57708DFF9C2 /* ADJEventMetadata.m in Sources */,
+				81EE8A15BB2D06A7F6ACDEB2E49BB95D /* ADJEventSuccess.m in Sources */,
+				085D3FA1771B999E0D2488BEB847D9B1 /* ADJGlobalParameters.m in Sources */,
+				4B42BD38B428057DBE05EAA27F0F0596 /* ADJLinkResolution.m in Sources */,
+				E120A65A8343A4959216F52A2956946A /* ADJLogger.m in Sources */,
+				0514CE6AA094826FCB374E7D7DB4C6BC /* ADJOdmManager.m in Sources */,
+				FF1B8B695ADC6FDA61945EC681161CA8 /* ADJPackageBuilder.m in Sources */,
+				AC20C3DAAED432250FF2EE12E678A867 /* ADJPackageHandler.m in Sources */,
+				EABBD7CB2962EDAD63D77F11B8BA354B /* ADJPackageParams.m in Sources */,
+				165A493EC31F1B142C490F1DE850CD57 /* ADJPurchaseVerificationHandler.m in Sources */,
+				FBA36D80D4B6B48772B34479CB48D5C7 /* ADJPurchaseVerificationResult.m in Sources */,
+				EA016084CC3D473E2CFA41B03AD38D94 /* ADJRequestHandler.m in Sources */,
+				B167FA7FA7535E163ACBBF3C7B22E00A /* ADJResponseData.m in Sources */,
+				A28B3D5571FE79959506CFB576006B8B /* ADJSdkClickHandler.m in Sources */,
+				4D4488BCA10F231F912B827E67BE00FF /* ADJSessionFailure.m in Sources */,
+				5A9FDEC8157F16C0AF02335A8C7AB729 /* ADJSessionSuccess.m in Sources */,
+				54AF3DFB2DBBBCEA2FEF7FE44D8D2304 /* ADJSKAdNetwork.m in Sources */,
+				2A21A9DE9042D7FF293B6D5B5EBCF52A /* ADJStoreInfo.m in Sources */,
+				155C17295C02055BCB6A08B31FFE344A /* ADJThirdPartySharing.m in Sources */,
+				C2D6EB6D554911D893A632C7235C78D0 /* ADJTimerCycle.m in Sources */,
+				C782ADED554A394BE9726EED4C4D302F /* ADJTimerOnce.m in Sources */,
+				5AFFA6FB0F5FD4CE2064A3F66CA06150 /* ADJUrlStrategy.m in Sources */,
+				E5A9F5E41104CBFC27F52F615C61A2A2 /* ADJUserDefaults.m in Sources */,
+				0B5ABA5880CE35CAAA8B822CE88E80B0 /* Adjust.m in Sources */,
+				3E5474BD3BE61F6AC69B85F1BD1F9B0A /* Adjust-dummy.m in Sources */,
+				877CADEBE43D29FDCD600DC8FBE4C284 /* ADJUtil.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		17E22F57E445C54F9CBCFA5DE3B1B523 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FBSDKCoreKit;
+			target = 28907903AF6DD0AD321D92CD660E7E23 /* FBSDKCoreKit */;
+			targetProxy = 6F646900FE022F9218E92729B6136F06 /* PBXContainerItemProxy */;
+		};
+		1D627A8270FC3BB341BE8EAD2F4CD33D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AdjustSignature;
+			target = 26FB84987CFFD20C5EE3572256C80B04 /* AdjustSignature */;
+			targetProxy = D65DC2379E21384427ADDBF13B98B3DD /* PBXContainerItemProxy */;
+		};
+		625462C2A65BEF937702E739158A39FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FBSDKCoreKit_Basics;
+			target = 8EA62FEAB23070050EFD4D4508D659E5 /* FBSDKCoreKit_Basics */;
+			targetProxy = E245C51F22023D688051CE93297BBFC7 /* PBXContainerItemProxy */;
+		};
+		94F592A5B524CDC895BB63C37EBEB10E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FBAEMKit;
+			target = 479BDBD165CD08E2159181E58CD2078F /* FBAEMKit */;
+			targetProxy = 1A97F68D92967FF64723D0C1CA1CEE5E /* PBXContainerItemProxy */;
+		};
+		9FC6053EB99B42C1574869999BB28A3E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FBSDKCoreKit_Basics;
+			target = 8EA62FEAB23070050EFD4D4508D659E5 /* FBSDKCoreKit_Basics */;
+			targetProxy = BA14F065A790C7B0EF545D0CDCA3EFC4 /* PBXContainerItemProxy */;
+		};
+		AF92BF89ECC7AA9A0E5DA490A776683B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FBAEMKit;
+			target = 479BDBD165CD08E2159181E58CD2078F /* FBAEMKit */;
+			targetProxy = C67481005A8ECE3D6104D515186D1B3C /* PBXContainerItemProxy */;
+		};
+		BE2E8D2DC1C2488A62A493EAD0558F4B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FBSDKCoreKit_Basics;
+			target = 8EA62FEAB23070050EFD4D4508D659E5 /* FBSDKCoreKit_Basics */;
+			targetProxy = D4DCED3E50DD4884C3B126546953D667 /* PBXContainerItemProxy */;
+		};
+		C493E02B517A492922B477F9EDFA2920 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Adjust-Adjust";
+			target = 471352CEDDB3183F0E470F770197C032 /* Adjust-Adjust */;
+			targetProxy = 636A42AA06508BF73B4038FB4A1E1DB5 /* PBXContainerItemProxy */;
+		};
+		D6F282BFCEE22837CA90D8F642BA0E5F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Adjust;
+			target = 7111F362EA0D14BECD8B96EA1EAA5F79 /* Adjust */;
+			targetProxy = D48670554DBBEDDBE277F74F96E52F53 /* PBXContainerItemProxy */;
+		};
+		D94778B63C9E75D75249DB1B023F5F36 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AdjustSignature;
+			target = 26FB84987CFFD20C5EE3572256C80B04 /* AdjustSignature */;
+			targetProxy = 0E5C210CD64969853607F1BA8D659BFA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1AEF4CFC74BE8D5E10176ED599FC15DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 359B445568A36E257604F8EAD44F7AB7 /* Adjust.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Adjust/Adjust-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = AdjustSdk;
+				PRODUCT_NAME = Adjust;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		407D00213B22F8665BF6FFC92651D4B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F38128B40E93C112B788BE19C6901AD3 /* FBSDKCoreKit_Basics.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5F5270E2F30BDF383AD0C7657D8B94A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C6DDCE0F915604621BBABE722EDF61D1 /* FBSDKCoreKit_Basics.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7F61D7A866D5005E987D463223322769 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 428411591F81648A5AC1188568A31FB6 /* FBAEMKit.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		942BFF4F994DD7D19C3AB9CC43100F9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E402D82E913343BFD08242ED55A12687 /* AdjustSignature.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9553C89E183877A5CB2F3C6801BEC129 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		B8162472BA871C29AD547BC3A61F410A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EAFADDE70BAB20D5921383967A33C8A7 /* Pods-Coachory.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B92194816CD555817018B3AE6BD0219D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B23A84C7189B8A9A304623DE5E523061 /* FBAEMKit.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D7EB5808742F795357A48F8FB201650A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 702C5E973533D65CF7C591F2F5A5306D /* FBSDKCoreKit.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DD99F91D8AE3D41256EF2F1941CD834A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4FA1AFFE2013B405CD16F929D548FAF1 /* Adjust.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Adjust/Adjust-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = AdjustSdk;
+				PRODUCT_NAME = Adjust;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E1CB788FD133A597943A599B1E949B7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 359B445568A36E257604F8EAD44F7AB7 /* Adjust.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Adjust";
+				IBSC_MODULE = AdjustSdk;
+				INFOPLIST_FILE = "Target Support Files/Adjust/ResourceBundle-Adjust-Adjust-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_NAME = Adjust;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		F00AB9903459617CD957AC7666A1213C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0ED1BD6D37B38BC1541B799FE39782C /* Pods-Coachory.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F225441A7A0999D14678767CD4042747 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4FA1AFFE2013B405CD16F929D548FAF1 /* Adjust.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Adjust";
+				IBSC_MODULE = AdjustSdk;
+				INFOPLIST_FILE = "Target Support Files/Adjust/ResourceBundle-Adjust-Adjust-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_NAME = Adjust;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		F737962FD00A6007F85ABE8B4354FBC3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1EED3DE5FCD98A05D279430A7FC1EC39 /* AdjustSignature.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FC4D48C7EE884A87C34B90F9D93E95E4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8AE3BA5C2A0B9E126508D7CC505C0EDD /* FBSDKCoreKit.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		442545805DAF10650DBA7C00DEAAD47B /* Build configuration list for PBXAggregateTarget "FBAEMKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B92194816CD555817018B3AE6BD0219D /* Debug */,
+				7F61D7A866D5005E987D463223322769 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */,
+				9553C89E183877A5CB2F3C6801BEC129 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4B5CAE583C36C047AA49CA1432682FCA /* Build configuration list for PBXAggregateTarget "FBSDKCoreKit_Basics" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				407D00213B22F8665BF6FFC92651D4B5 /* Debug */,
+				5F5270E2F30BDF383AD0C7657D8B94A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C70BCBE0E9AC473A7B4D09252A75432 /* Build configuration list for PBXNativeTarget "Adjust-Adjust" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F225441A7A0999D14678767CD4042747 /* Debug */,
+				E1CB788FD133A597943A599B1E949B7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A8CA68AE9AC9164A2A8258B9F03870E4 /* Build configuration list for PBXAggregateTarget "AdjustSignature" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F737962FD00A6007F85ABE8B4354FBC3 /* Debug */,
+				942BFF4F994DD7D19C3AB9CC43100F9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C320C79E1F381838923FC2BF4FAB74A1 /* Build configuration list for PBXAggregateTarget "FBSDKCoreKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC4D48C7EE884A87C34B90F9D93E95E4 /* Debug */,
+				D7EB5808742F795357A48F8FB201650A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E8DB13D88FFAC9E34573B97AEC447BE0 /* Build configuration list for PBXNativeTarget "Pods-Coachory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00AB9903459617CD957AC7666A1213C /* Debug */,
+				B8162472BA871C29AD547BC3A61F410A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F729348B644B4672E86BC8C3C716D29D /* Build configuration list for PBXNativeTarget "Adjust" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD99F91D8AE3D41256EF2F1941CD834A /* Debug */,
+				1AEF4CFC74BE8D5E10176ED599FC15DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

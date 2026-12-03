@@ -1,0 +1,35 @@
+PODS:
+  - Adjust (5.5.2):
+    - Adjust/Adjust (= 5.5.2)
+  - Adjust/Adjust (5.5.2):
+    - AdjustSignature (= 3.62.0)
+  - AdjustSignature (3.62.0)
+  - FBAEMKit (18.0.2):
+    - FBSDKCoreKit_Basics (= 18.0.2)
+  - FBSDKCoreKit (18.0.2):
+    - FBAEMKit (= 18.0.2)
+    - FBSDKCoreKit_Basics (= 18.0.2)
+  - FBSDKCoreKit_Basics (18.0.2)
+
+DEPENDENCIES:
+  - Adjust
+  - FBSDKCoreKit
+
+SPEC REPOS:
+  trunk:
+    - Adjust
+    - AdjustSignature
+    - FBAEMKit
+    - FBSDKCoreKit
+    - FBSDKCoreKit_Basics
+
+SPEC CHECKSUMS:
+  Adjust: b413bea97bf8056adf741481c4deab34e2d9de64
+  AdjustSignature: 682d788005a6e21557913a9dc0381ae8d943ca0a
+  FBAEMKit: 56a4f5a9607957b547b6458b17a98c5bb2736367
+  FBSDKCoreKit: 54f1240567e16862ab71c53c33dc347db5c524c5
+  FBSDKCoreKit_Basics: eb530cd6a79030dbb11df460aafb2767bcad9028
+
+PODFILE CHECKSUM: 683c0a13b5fba9f4081e33ad13bb935d7dc6b253
+
+COCOAPODS: 1.16.2

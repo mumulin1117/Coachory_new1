@@ -1,0 +1,723 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3EABC5742F9F4EC900D88490 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC54D2F9F4EC900D88490 /* AppDelegate.m */; };
+		3EABC5752F9F4EC900D88490 /* AppRootController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC54F2F9F4EC900D88490 /* AppRootController.m */; };
+		3EABC5762F9F4EC900D88490 /* AthleteRollController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5522F9F4EC900D88490 /* AthleteRollController.m */; };
+		3EABC5772F9F4EC900D88490 /* BalanceTrailController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5542F9F4EC900D88490 /* BalanceTrailController.m */; };
+		3EABC5782F9F4EC900D88490 /* ClientDetailController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5562F9F4EC900D88490 /* ClientDetailController.m */; };
+		3EABC5792F9F4EC900D88490 /* ClientEditController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5582F9F4EC900D88490 /* ClientEditController.m */; };
+		3EABC57A2F9F4EC900D88490 /* CoachoryUI.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC55A2F9F4EC900D88490 /* CoachoryUI.m */; };
+		3EABC57B2F9F4EC900D88490 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC55E2F9F4EC900D88490 /* main.m */; };
+		3EABC57C2F9F4EC900D88490 /* PulseBoardController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5622F9F4EC900D88490 /* PulseBoardController.m */; };
+		3EABC57D2F9F4EC900D88490 /* ReachFormController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5642F9F4EC900D88490 /* ReachFormController.m */; };
+		3EABC57E2F9F4EC900D88490 /* ReachQueueController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5662F9F4EC900D88490 /* ReachQueueController.m */; };
+		3EABC57F2F9F4EC900D88490 /* RosterVault.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5682F9F4EC900D88490 /* RosterVault.m */; };
+		3EABC5802F9F4EC900D88490 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC56A2F9F4EC900D88490 /* SceneDelegate.m */; };
+		3EABC5812F9F4EC900D88490 /* SessionDetailController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC56C2F9F4EC900D88490 /* SessionDetailController.m */; };
+		3EABC5822F9F4EC900D88490 /* SessionEditController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC56E2F9F4EC900D88490 /* SessionEditController.m */; };
+		3EABC5832F9F4EC900D88490 /* SessionForgeController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5702F9F4EC900D88490 /* SessionForgeController.m */; };
+		3EABC5842F9F4EC900D88490 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5722F9F4EC900D88490 /* ViewController.m */; };
+		3EABC5852F9F4EC900D88490 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3EABC5502F9F4EC900D88490 /* Assets.xcassets */; };
+		3EABC5872F9F4EC900D88490 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3EABC55D2F9F4EC900D88490 /* LaunchScreen.storyboard */; };
+		3EABC5882F9F4EC900D88490 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3EABC5602F9F4EC900D88490 /* Main.storyboard */; };
+		3EABC5892F9F5B0100D88490 /* AppBackground.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC58A2F9F5B0100D88490 /* AppBackground.m */; };
+		3EABC58D2F9F5B0100D88490 /* FormInput.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC58E2F9F5B0100D88490 /* FormInput.m */; };
+		3EABC58F2F9F5B0100D88490 /* GlassCard.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5902F9F5B0100D88490 /* GlassCard.m */; };
+		3EABC5912F9F5B0100D88490 /* MetricItem.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5922F9F5B0100D88490 /* MetricItem.m */; };
+		3EABC5932F9F5B0100D88490 /* PrimaryButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5942F9F5B0100D88490 /* PrimaryButton.m */; };
+		3EABC5952F9F5B0100D88490 /* StatusPill.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5962F9F5B0100D88490 /* StatusPill.m */; };
+		3EABC59E2F9F900100D88490 /* CoachoryWelcomeGateController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5A02F9F900100D88490 /* CoachoryWelcomeGateController.m */; };
+		3EABC5A32FA04B1100D88490 /* CoachorySessionPackValueBank.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5A22FA04B1100D88490 /* CoachorySessionPackValueBank.m */; };
+		3EABC5A62FA04B1100D88490 /* CoachorySessionPackValueShelfController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5A52FA04B1100D88490 /* CoachorySessionPackValueShelfController.m */; };
+		3EABC5A82FA04B1100D88490 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EABC5A72FA04B1100D88490 /* StoreKit.framework */; };
+		3EABC5AA301BD43000D88490 /* CoachoryFitnessSheetStackField.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5B1301BD43000D88490 /* CoachoryFitnessSheetStackField.m */; };
+		3EABC5AB301BD43000D88490 /* CoachoryTrainingDateMarkController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5B3301BD43000D88490 /* CoachoryTrainingDateMarkController.m */; };
+		3EABC5AC301BD43000D88490 /* CoachoryRoutineBlockCardController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5B5301BD43000D88490 /* CoachoryRoutineBlockCardController.m */; };
+		3EABC5AD301BD43000D88490 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EABC5B6301BD43000D88490 /* WebKit.framework */; };
+		3EABC5AE301BD43000D88490 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EABC5B7301BD43000D88490 /* CoreLocation.framework */; };
+		3EABC5AF301BD43000D88490 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EABC5B8301BD43000D88490 /* Security.framework */; };
+		3EABC5B0301BD43000D88490 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EABC5B9301BD43000D88490 /* UserNotifications.framework */; };
+		3EABC5BB301BE29000D88490 /* CoachoryFitDeskShelf.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5BF301BE29000D88490 /* CoachoryFitDeskShelf.m */; };
+		3EABC5BC301BE29000D88490 /* CoachoryTrainingDeskFrame.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5C1301BE29000D88490 /* CoachoryTrainingDeskFrame.m */; };
+		3EABC5BD301BE29000D88490 /* CoachoryCoachSlotPlan.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5C3301BE29000D88490 /* CoachoryCoachSlotPlan.m */; };
+		3EABC5C4301BEF2000D88490 /* CoachoryCoachFlowCard.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5C6301BEF2000D88490 /* CoachoryCoachFlowCard.m */; };
+		3EABC5C7301C069000D88490 /* CoachoryMovementCuePad.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EABC5C9301C069000D88490 /* CoachoryMovementCuePad.m */; };
+		69020AC116C648D9EFB082C3 /* libPods-Coachory.a in Frameworks */ = {isa = PBXBuildFile; fileRef = BB0FF9FFE50994E84345B7A4 /* libPods-Coachory.a */; };
+		F59A5F0330C16B240037B5FB /* CoachoryCapitalFlowAccountsController.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A5EF930C16B240037B5FB /* CoachoryCapitalFlowAccountsController.m */; };
+		F59A5F0430C16B240037B5FB /* CoachoryCapitalFlowPatternShelf.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A5EFF30C16B240037B5FB /* CoachoryCapitalFlowPatternShelf.m */; };
+		F59A5F0530C16B240037B5FB /* CoachoryCapitalFlowActivityController.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A5EFB30C16B240037B5FB /* CoachoryCapitalFlowActivityController.m */; };
+		F59A5F0630C16B240037B5FB /* CoachoryCapitalFlowPortfolioController.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A5F0130C16B240037B5FB /* CoachoryCapitalFlowPortfolioController.m */; };
+		F59A5F0730C16B240037B5FB /* CoachoryCapitalFlowOverviewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A5EFD30C16B240037B5FB /* CoachoryCapitalFlowOverviewController.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3E326F66301B53CB00B3F640 /* Coachory.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Coachory.entitlements; sourceTree = "<group>"; };
+		3EA8488D2F9B6671003499D6 /* Coachory.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Coachory.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3EABC54C2F9F4EC900D88490 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		3EABC54D2F9F4EC900D88490 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		3EABC54E2F9F4EC900D88490 /* AppRootController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppRootController.h; sourceTree = "<group>"; };
+		3EABC54F2F9F4EC900D88490 /* AppRootController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppRootController.m; sourceTree = "<group>"; };
+		3EABC5502F9F4EC900D88490 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3EABC5512F9F4EC900D88490 /* AthleteRollController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AthleteRollController.h; sourceTree = "<group>"; };
+		3EABC5522F9F4EC900D88490 /* AthleteRollController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AthleteRollController.m; sourceTree = "<group>"; };
+		3EABC5532F9F4EC900D88490 /* BalanceTrailController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BalanceTrailController.h; sourceTree = "<group>"; };
+		3EABC5542F9F4EC900D88490 /* BalanceTrailController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BalanceTrailController.m; sourceTree = "<group>"; };
+		3EABC5552F9F4EC900D88490 /* ClientDetailController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ClientDetailController.h; sourceTree = "<group>"; };
+		3EABC5562F9F4EC900D88490 /* ClientDetailController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ClientDetailController.m; sourceTree = "<group>"; };
+		3EABC5572F9F4EC900D88490 /* ClientEditController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ClientEditController.h; sourceTree = "<group>"; };
+		3EABC5582F9F4EC900D88490 /* ClientEditController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ClientEditController.m; sourceTree = "<group>"; };
+		3EABC5592F9F4EC900D88490 /* CoachoryUI.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryUI.h; sourceTree = "<group>"; };
+		3EABC55A2F9F4EC900D88490 /* CoachoryUI.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryUI.m; sourceTree = "<group>"; };
+		3EABC55B2F9F4EC900D88490 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3EABC55C2F9F4EC900D88490 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		3EABC55E2F9F4EC900D88490 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		3EABC55F2F9F4EC900D88490 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		3EABC5612F9F4EC900D88490 /* PulseBoardController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PulseBoardController.h; sourceTree = "<group>"; };
+		3EABC5622F9F4EC900D88490 /* PulseBoardController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PulseBoardController.m; sourceTree = "<group>"; };
+		3EABC5632F9F4EC900D88490 /* ReachFormController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ReachFormController.h; sourceTree = "<group>"; };
+		3EABC5642F9F4EC900D88490 /* ReachFormController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ReachFormController.m; sourceTree = "<group>"; };
+		3EABC5652F9F4EC900D88490 /* ReachQueueController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ReachQueueController.h; sourceTree = "<group>"; };
+		3EABC5662F9F4EC900D88490 /* ReachQueueController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ReachQueueController.m; sourceTree = "<group>"; };
+		3EABC5672F9F4EC900D88490 /* RosterVault.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RosterVault.h; sourceTree = "<group>"; };
+		3EABC5682F9F4EC900D88490 /* RosterVault.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RosterVault.m; sourceTree = "<group>"; };
+		3EABC5692F9F4EC900D88490 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		3EABC56A2F9F4EC900D88490 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		3EABC56B2F9F4EC900D88490 /* SessionDetailController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SessionDetailController.h; sourceTree = "<group>"; };
+		3EABC56C2F9F4EC900D88490 /* SessionDetailController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SessionDetailController.m; sourceTree = "<group>"; };
+		3EABC56D2F9F4EC900D88490 /* SessionEditController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SessionEditController.h; sourceTree = "<group>"; };
+		3EABC56E2F9F4EC900D88490 /* SessionEditController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SessionEditController.m; sourceTree = "<group>"; };
+		3EABC56F2F9F4EC900D88490 /* SessionForgeController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SessionForgeController.h; sourceTree = "<group>"; };
+		3EABC5702F9F4EC900D88490 /* SessionForgeController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SessionForgeController.m; sourceTree = "<group>"; };
+		3EABC5712F9F4EC900D88490 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		3EABC5722F9F4EC900D88490 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		3EABC58A2F9F5B0100D88490 /* AppBackground.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppBackground.m; sourceTree = "<group>"; };
+		3EABC58E2F9F5B0100D88490 /* FormInput.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FormInput.m; sourceTree = "<group>"; };
+		3EABC5902F9F5B0100D88490 /* GlassCard.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GlassCard.m; sourceTree = "<group>"; };
+		3EABC5922F9F5B0100D88490 /* MetricItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MetricItem.m; sourceTree = "<group>"; };
+		3EABC5942F9F5B0100D88490 /* PrimaryButton.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PrimaryButton.m; sourceTree = "<group>"; };
+		3EABC5962F9F5B0100D88490 /* StatusPill.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = StatusPill.m; sourceTree = "<group>"; };
+		3EABC5972F9F5B0100D88490 /* AppBackground.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppBackground.h; sourceTree = "<group>"; };
+		3EABC5992F9F5B0100D88490 /* FormInput.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FormInput.h; sourceTree = "<group>"; };
+		3EABC59A2F9F5B0100D88490 /* GlassCard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GlassCard.h; sourceTree = "<group>"; };
+		3EABC59B2F9F5B0100D88490 /* MetricItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MetricItem.h; sourceTree = "<group>"; };
+		3EABC59C2F9F5B0100D88490 /* PrimaryButton.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PrimaryButton.h; sourceTree = "<group>"; };
+		3EABC59D2F9F5B0100D88490 /* StatusPill.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StatusPill.h; sourceTree = "<group>"; };
+		3EABC59F2F9F900100D88490 /* CoachoryWelcomeGateController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryWelcomeGateController.h; sourceTree = "<group>"; };
+		3EABC5A02F9F900100D88490 /* CoachoryWelcomeGateController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryWelcomeGateController.m; sourceTree = "<group>"; };
+		3EABC5A12FA04B1100D88490 /* CoachorySessionPackValueBank.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachorySessionPackValueBank.h; sourceTree = "<group>"; };
+		3EABC5A22FA04B1100D88490 /* CoachorySessionPackValueBank.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachorySessionPackValueBank.m; sourceTree = "<group>"; };
+		3EABC5A42FA04B1100D88490 /* CoachorySessionPackValueShelfController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachorySessionPackValueShelfController.h; sourceTree = "<group>"; };
+		3EABC5A52FA04B1100D88490 /* CoachorySessionPackValueShelfController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachorySessionPackValueShelfController.m; sourceTree = "<group>"; };
+		3EABC5A72FA04B1100D88490 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		3EABC5B1301BD43000D88490 /* CoachoryFitnessSheetStackField.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryFitnessSheetStackField.m; sourceTree = "<group>"; };
+		3EABC5B2301BD43000D88490 /* CoachoryTrainingDateMarkController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryTrainingDateMarkController.h; sourceTree = "<group>"; };
+		3EABC5B3301BD43000D88490 /* CoachoryTrainingDateMarkController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryTrainingDateMarkController.m; sourceTree = "<group>"; };
+		3EABC5B4301BD43000D88490 /* CoachoryRoutineBlockCardController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryRoutineBlockCardController.h; sourceTree = "<group>"; };
+		3EABC5B5301BD43000D88490 /* CoachoryRoutineBlockCardController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryRoutineBlockCardController.m; sourceTree = "<group>"; };
+		3EABC5B6301BD43000D88490 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		3EABC5B7301BD43000D88490 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		3EABC5B8301BD43000D88490 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		3EABC5B9301BD43000D88490 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		3EABC5BA301BD43000D88490 /* CoachoryFitnessSheetStackField.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryFitnessSheetStackField.h; sourceTree = "<group>"; };
+		3EABC5BE301BE29000D88490 /* CoachoryFitDeskShelf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryFitDeskShelf.h; sourceTree = "<group>"; };
+		3EABC5BF301BE29000D88490 /* CoachoryFitDeskShelf.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryFitDeskShelf.m; sourceTree = "<group>"; };
+		3EABC5C0301BE29000D88490 /* CoachoryTrainingDeskFrame.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryTrainingDeskFrame.h; sourceTree = "<group>"; };
+		3EABC5C1301BE29000D88490 /* CoachoryTrainingDeskFrame.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryTrainingDeskFrame.m; sourceTree = "<group>"; };
+		3EABC5C2301BE29000D88490 /* CoachoryCoachSlotPlan.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryCoachSlotPlan.h; sourceTree = "<group>"; };
+		3EABC5C3301BE29000D88490 /* CoachoryCoachSlotPlan.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryCoachSlotPlan.m; sourceTree = "<group>"; };
+		3EABC5C5301BEF2000D88490 /* CoachoryCoachFlowCard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryCoachFlowCard.h; sourceTree = "<group>"; };
+		3EABC5C6301BEF2000D88490 /* CoachoryCoachFlowCard.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryCoachFlowCard.m; sourceTree = "<group>"; };
+		3EABC5C8301C069000D88490 /* CoachoryMovementCuePad.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryMovementCuePad.h; sourceTree = "<group>"; };
+		3EABC5C9301C069000D88490 /* CoachoryMovementCuePad.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryMovementCuePad.m; sourceTree = "<group>"; };
+		616BEB922BCBF81DCC01BB42 /* Pods-Coachory.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Coachory.debug.xcconfig"; path = "Target Support Files/Pods-Coachory/Pods-Coachory.debug.xcconfig"; sourceTree = "<group>"; };
+		75DB606A7AFABDC8CCF6043A /* Pods-Coachory.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Coachory.release.xcconfig"; path = "Target Support Files/Pods-Coachory/Pods-Coachory.release.xcconfig"; sourceTree = "<group>"; };
+		BB0FF9FFE50994E84345B7A4 /* libPods-Coachory.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Coachory.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F59A5EF830C16B240037B5FB /* CoachoryCapitalFlowAccountsController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryCapitalFlowAccountsController.h; sourceTree = "<group>"; };
+		F59A5EF930C16B240037B5FB /* CoachoryCapitalFlowAccountsController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryCapitalFlowAccountsController.m; sourceTree = "<group>"; };
+		F59A5EFA30C16B240037B5FB /* CoachoryCapitalFlowActivityController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryCapitalFlowActivityController.h; sourceTree = "<group>"; };
+		F59A5EFB30C16B240037B5FB /* CoachoryCapitalFlowActivityController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryCapitalFlowActivityController.m; sourceTree = "<group>"; };
+		F59A5EFC30C16B240037B5FB /* CoachoryCapitalFlowOverviewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryCapitalFlowOverviewController.h; sourceTree = "<group>"; };
+		F59A5EFD30C16B240037B5FB /* CoachoryCapitalFlowOverviewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryCapitalFlowOverviewController.m; sourceTree = "<group>"; };
+		F59A5EFE30C16B240037B5FB /* CoachoryCapitalFlowPatternShelf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryCapitalFlowPatternShelf.h; sourceTree = "<group>"; };
+		F59A5EFF30C16B240037B5FB /* CoachoryCapitalFlowPatternShelf.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryCapitalFlowPatternShelf.m; sourceTree = "<group>"; };
+		F59A5F0030C16B240037B5FB /* CoachoryCapitalFlowPortfolioController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoachoryCapitalFlowPortfolioController.h; sourceTree = "<group>"; };
+		F59A5F0130C16B240037B5FB /* CoachoryCapitalFlowPortfolioController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoachoryCapitalFlowPortfolioController.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3EA8488A2F9B6671003499D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EABC5B0301BD43000D88490 /* UserNotifications.framework in Frameworks */,
+				3EABC5AF301BD43000D88490 /* Security.framework in Frameworks */,
+				3EABC5AE301BD43000D88490 /* CoreLocation.framework in Frameworks */,
+				3EABC5AD301BD43000D88490 /* WebKit.framework in Frameworks */,
+				3EABC5A82FA04B1100D88490 /* StoreKit.framework in Frameworks */,
+				69020AC116C648D9EFB082C3 /* libPods-Coachory.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0EA7DEAA9A56D673C3FCADEC /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				616BEB922BCBF81DCC01BB42 /* Pods-Coachory.debug.xcconfig */,
+				75DB606A7AFABDC8CCF6043A /* Pods-Coachory.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		3EA848842F9B6671003499D6 = {
+			isa = PBXGroup;
+			children = (
+				3EABC5732F9F4EC900D88490 /* Coachory */,
+				3EA8488E2F9B6671003499D6 /* Products */,
+				0EA7DEAA9A56D673C3FCADEC /* Pods */,
+				9F88A762DAF289A0D8516FFD /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		3EA8488E2F9B6671003499D6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3EA8488D2F9B6671003499D6 /* Coachory.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3EABC5732F9F4EC900D88490 /* Coachory */ = {
+			isa = PBXGroup;
+			children = (
+				F59A5F0230C16B240037B5FB /* Coayewar */,
+				3E326F66301B53CB00B3F640 /* Coachory.entitlements */,
+				3EABC55E2F9F4EC900D88490 /* main.m */,
+				3EABC55D2F9F4EC900D88490 /* LaunchScreen.storyboard */,
+				3EABC5602F9F4EC900D88490 /* Main.storyboard */,
+				3EABC55B2F9F4EC900D88490 /* Info.plist */,
+				3EABC5502F9F4EC900D88490 /* Assets.xcassets */,
+				3EABC54C2F9F4EC900D88490 /* AppDelegate.h */,
+				3EABC54D2F9F4EC900D88490 /* AppDelegate.m */,
+				3EABC5692F9F4EC900D88490 /* SceneDelegate.h */,
+				3EABC56A2F9F4EC900D88490 /* SceneDelegate.m */,
+				3EABC5972F9F5B0100D88490 /* AppBackground.h */,
+				3EABC58A2F9F5B0100D88490 /* AppBackground.m */,
+				3EABC54E2F9F4EC900D88490 /* AppRootController.h */,
+				3EABC54F2F9F4EC900D88490 /* AppRootController.m */,
+				3EABC5512F9F4EC900D88490 /* AthleteRollController.h */,
+				3EABC5522F9F4EC900D88490 /* AthleteRollController.m */,
+				3EABC5532F9F4EC900D88490 /* BalanceTrailController.h */,
+				3EABC5542F9F4EC900D88490 /* BalanceTrailController.m */,
+				3EABC5552F9F4EC900D88490 /* ClientDetailController.h */,
+				3EABC5562F9F4EC900D88490 /* ClientDetailController.m */,
+				3EABC5572F9F4EC900D88490 /* ClientEditController.h */,
+				3EABC5582F9F4EC900D88490 /* ClientEditController.m */,
+				3EABC5592F9F4EC900D88490 /* CoachoryUI.h */,
+				3EABC55A2F9F4EC900D88490 /* CoachoryUI.m */,
+				3EABC5A12FA04B1100D88490 /* CoachorySessionPackValueBank.h */,
+				3EABC5A22FA04B1100D88490 /* CoachorySessionPackValueBank.m */,
+				3EABC5A42FA04B1100D88490 /* CoachorySessionPackValueShelfController.h */,
+				3EABC5A52FA04B1100D88490 /* CoachorySessionPackValueShelfController.m */,
+				3EABC5BA301BD43000D88490 /* CoachoryFitnessSheetStackField.h */,
+				3EABC5B1301BD43000D88490 /* CoachoryFitnessSheetStackField.m */,
+				3EABC5B2301BD43000D88490 /* CoachoryTrainingDateMarkController.h */,
+				3EABC5B3301BD43000D88490 /* CoachoryTrainingDateMarkController.m */,
+				3EABC5B4301BD43000D88490 /* CoachoryRoutineBlockCardController.h */,
+				3EABC5B5301BD43000D88490 /* CoachoryRoutineBlockCardController.m */,
+				3EABC5C2301BE29000D88490 /* CoachoryCoachSlotPlan.h */,
+				3EABC5C3301BE29000D88490 /* CoachoryCoachSlotPlan.m */,
+				3EABC5C5301BEF2000D88490 /* CoachoryCoachFlowCard.h */,
+				3EABC5C6301BEF2000D88490 /* CoachoryCoachFlowCard.m */,
+				3EABC5BE301BE29000D88490 /* CoachoryFitDeskShelf.h */,
+				3EABC5BF301BE29000D88490 /* CoachoryFitDeskShelf.m */,
+				3EABC5C8301C069000D88490 /* CoachoryMovementCuePad.h */,
+				3EABC5C9301C069000D88490 /* CoachoryMovementCuePad.m */,
+				3EABC5C0301BE29000D88490 /* CoachoryTrainingDeskFrame.h */,
+				3EABC5C1301BE29000D88490 /* CoachoryTrainingDeskFrame.m */,
+				3EABC5992F9F5B0100D88490 /* FormInput.h */,
+				3EABC58E2F9F5B0100D88490 /* FormInput.m */,
+				3EABC59A2F9F5B0100D88490 /* GlassCard.h */,
+				3EABC5902F9F5B0100D88490 /* GlassCard.m */,
+				3EABC59B2F9F5B0100D88490 /* MetricItem.h */,
+				3EABC5922F9F5B0100D88490 /* MetricItem.m */,
+				3EABC59C2F9F5B0100D88490 /* PrimaryButton.h */,
+				3EABC5942F9F5B0100D88490 /* PrimaryButton.m */,
+				3EABC5612F9F4EC900D88490 /* PulseBoardController.h */,
+				3EABC5622F9F4EC900D88490 /* PulseBoardController.m */,
+				3EABC5632F9F4EC900D88490 /* ReachFormController.h */,
+				3EABC5642F9F4EC900D88490 /* ReachFormController.m */,
+				3EABC5652F9F4EC900D88490 /* ReachQueueController.h */,
+				3EABC5662F9F4EC900D88490 /* ReachQueueController.m */,
+				3EABC5672F9F4EC900D88490 /* RosterVault.h */,
+				3EABC5682F9F4EC900D88490 /* RosterVault.m */,
+				3EABC56B2F9F4EC900D88490 /* SessionDetailController.h */,
+				3EABC56C2F9F4EC900D88490 /* SessionDetailController.m */,
+				3EABC56D2F9F4EC900D88490 /* SessionEditController.h */,
+				3EABC56E2F9F4EC900D88490 /* SessionEditController.m */,
+				3EABC56F2F9F4EC900D88490 /* SessionForgeController.h */,
+				3EABC5702F9F4EC900D88490 /* SessionForgeController.m */,
+				3EABC59D2F9F5B0100D88490 /* StatusPill.h */,
+				3EABC5962F9F5B0100D88490 /* StatusPill.m */,
+				3EABC5712F9F4EC900D88490 /* ViewController.h */,
+				3EABC5722F9F4EC900D88490 /* ViewController.m */,
+				3EABC59F2F9F900100D88490 /* CoachoryWelcomeGateController.h */,
+				3EABC5A02F9F900100D88490 /* CoachoryWelcomeGateController.m */,
+				3EABC5B6301BD43000D88490 /* WebKit.framework */,
+				3EABC5B7301BD43000D88490 /* CoreLocation.framework */,
+				3EABC5B8301BD43000D88490 /* Security.framework */,
+				3EABC5B9301BD43000D88490 /* UserNotifications.framework */,
+				3EABC5A72FA04B1100D88490 /* StoreKit.framework */,
+			);
+			path = Coachory;
+			sourceTree = "<group>";
+		};
+		9F88A762DAF289A0D8516FFD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BB0FF9FFE50994E84345B7A4 /* libPods-Coachory.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F59A5F0230C16B240037B5FB /* Coayewar */ = {
+			isa = PBXGroup;
+			children = (
+				F59A5EF830C16B240037B5FB /* CoachoryCapitalFlowAccountsController.h */,
+				F59A5EF930C16B240037B5FB /* CoachoryCapitalFlowAccountsController.m */,
+				F59A5EFA30C16B240037B5FB /* CoachoryCapitalFlowActivityController.h */,
+				F59A5EFB30C16B240037B5FB /* CoachoryCapitalFlowActivityController.m */,
+				F59A5EFC30C16B240037B5FB /* CoachoryCapitalFlowOverviewController.h */,
+				F59A5EFD30C16B240037B5FB /* CoachoryCapitalFlowOverviewController.m */,
+				F59A5EFE30C16B240037B5FB /* CoachoryCapitalFlowPatternShelf.h */,
+				F59A5EFF30C16B240037B5FB /* CoachoryCapitalFlowPatternShelf.m */,
+				F59A5F0030C16B240037B5FB /* CoachoryCapitalFlowPortfolioController.h */,
+				F59A5F0130C16B240037B5FB /* CoachoryCapitalFlowPortfolioController.m */,
+			);
+			path = Coayewar;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3EA8488C2F9B6671003499D6 /* Coachory */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3EA848A52F9B6673003499D6 /* Build configuration list for PBXNativeTarget "Coachory" */;
+			buildPhases = (
+				06140DFBFD7DE07D43959EA9 /* [CP] Check Pods Manifest.lock */,
+				3EA848892F9B6671003499D6 /* Sources */,
+				3EA8488A2F9B6671003499D6 /* Frameworks */,
+				3EA8488B2F9B6671003499D6 /* Resources */,
+				896EB4B3AB8864438AF9B0CD /* [CP] Embed Pods Frameworks */,
+				BB97F4E213A9CCD0AFA22578 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Coachory;
+			productName = Coachory;
+			productReference = 3EA8488D2F9B6671003499D6 /* Coachory.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3EA848852F9B6671003499D6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					3EA8488C2F9B6671003499D6 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 3EA848882F9B6671003499D6 /* Build configuration list for PBXProject "Coachory" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3EA848842F9B6671003499D6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3EA8488E2F9B6671003499D6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3EA8488C2F9B6671003499D6 /* Coachory */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3EA8488B2F9B6671003499D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EABC5852F9F4EC900D88490 /* Assets.xcassets in Resources */,
+				3EABC5872F9F4EC900D88490 /* LaunchScreen.storyboard in Resources */,
+				3EABC5882F9F4EC900D88490 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		06140DFBFD7DE07D43959EA9 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Coachory-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		896EB4B3AB8864438AF9B0CD /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Coachory/Pods-Coachory-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Coachory/Pods-Coachory-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Coachory/Pods-Coachory-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BB97F4E213A9CCD0AFA22578 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Coachory/Pods-Coachory-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Coachory/Pods-Coachory-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Coachory/Pods-Coachory-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3EA848892F9B6671003499D6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EABC5742F9F4EC900D88490 /* AppDelegate.m in Sources */,
+				3EABC5892F9F5B0100D88490 /* AppBackground.m in Sources */,
+				3EABC5752F9F4EC900D88490 /* AppRootController.m in Sources */,
+				3EABC5762F9F4EC900D88490 /* AthleteRollController.m in Sources */,
+				3EABC5772F9F4EC900D88490 /* BalanceTrailController.m in Sources */,
+				3EABC5782F9F4EC900D88490 /* ClientDetailController.m in Sources */,
+				3EABC5792F9F4EC900D88490 /* ClientEditController.m in Sources */,
+				3EABC57A2F9F4EC900D88490 /* CoachoryUI.m in Sources */,
+				3EABC5AA301BD43000D88490 /* CoachoryFitnessSheetStackField.m in Sources */,
+				3EABC5C4301BEF2000D88490 /* CoachoryCoachFlowCard.m in Sources */,
+				3EABC5BD301BE29000D88490 /* CoachoryCoachSlotPlan.m in Sources */,
+				3EABC5BB301BE29000D88490 /* CoachoryFitDeskShelf.m in Sources */,
+				3EABC5C7301C069000D88490 /* CoachoryMovementCuePad.m in Sources */,
+				F59A5F0330C16B240037B5FB /* CoachoryCapitalFlowAccountsController.m in Sources */,
+				F59A5F0430C16B240037B5FB /* CoachoryCapitalFlowPatternShelf.m in Sources */,
+				F59A5F0530C16B240037B5FB /* CoachoryCapitalFlowActivityController.m in Sources */,
+				F59A5F0630C16B240037B5FB /* CoachoryCapitalFlowPortfolioController.m in Sources */,
+				F59A5F0730C16B240037B5FB /* CoachoryCapitalFlowOverviewController.m in Sources */,
+				3EABC5AC301BD43000D88490 /* CoachoryRoutineBlockCardController.m in Sources */,
+				3EABC5A32FA04B1100D88490 /* CoachorySessionPackValueBank.m in Sources */,
+				3EABC5A62FA04B1100D88490 /* CoachorySessionPackValueShelfController.m in Sources */,
+				3EABC5BC301BE29000D88490 /* CoachoryTrainingDeskFrame.m in Sources */,
+				3EABC5AB301BD43000D88490 /* CoachoryTrainingDateMarkController.m in Sources */,
+				3EABC58D2F9F5B0100D88490 /* FormInput.m in Sources */,
+				3EABC58F2F9F5B0100D88490 /* GlassCard.m in Sources */,
+				3EABC57B2F9F4EC900D88490 /* main.m in Sources */,
+				3EABC5912F9F5B0100D88490 /* MetricItem.m in Sources */,
+				3EABC5932F9F5B0100D88490 /* PrimaryButton.m in Sources */,
+				3EABC57C2F9F4EC900D88490 /* PulseBoardController.m in Sources */,
+				3EABC57D2F9F4EC900D88490 /* ReachFormController.m in Sources */,
+				3EABC57E2F9F4EC900D88490 /* ReachQueueController.m in Sources */,
+				3EABC57F2F9F4EC900D88490 /* RosterVault.m in Sources */,
+				3EABC5802F9F4EC900D88490 /* SceneDelegate.m in Sources */,
+				3EABC5812F9F4EC900D88490 /* SessionDetailController.m in Sources */,
+				3EABC5822F9F4EC900D88490 /* SessionEditController.m in Sources */,
+				3EABC5832F9F4EC900D88490 /* SessionForgeController.m in Sources */,
+				3EABC5952F9F5B0100D88490 /* StatusPill.m in Sources */,
+				3EABC5842F9F4EC900D88490 /* ViewController.m in Sources */,
+				3EABC59E2F9F900100D88490 /* CoachoryWelcomeGateController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		3EABC55D2F9F4EC900D88490 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3EABC55C2F9F4EC900D88490 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		3EABC5602F9F4EC900D88490 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3EABC55F2F9F4EC900D88490 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		3EA848A62F9B6673003499D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 616BEB922BCBF81DCC01BB42 /* Pods-Coachory.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Coachory/Coachory.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 50;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Coachory/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Onlyfollow;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitness.Coachory;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3EA848A72F9B6673003499D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 75DB606A7AFABDC8CCF6043A /* Pods-Coachory.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Coachory/Coachory.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 50;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Coachory/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Onlyfollow;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitness.Coachory;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3EA848A82F9B6673003499D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		3EA848A92F9B6673003499D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3EA848882F9B6671003499D6 /* Build configuration list for PBXProject "Coachory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EA848A82F9B6673003499D6 /* Debug */,
+				3EA848A92F9B6673003499D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3EA848A52F9B6673003499D6 /* Build configuration list for PBXNativeTarget "Coachory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EA848A62F9B6673003499D6 /* Debug */,
+				3EA848A72F9B6673003499D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3EA848852F9B6671003499D6 /* Project object */;
+}

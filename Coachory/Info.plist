@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FacebookAdvertiserIDCollectionEnabled</key>
+	<true/>
+	<key>FacebookAutoLogAppEventsEnabled</key>
+	<true/>
+	<key>FacebookClientToken</key>
+	<string>61b957ef4e5afc3dc19f8db4090fb36c</string>
+	<key>FacebookAppID</key>
+	<string>2245456722887363</string>
+	<key>FacebookDisplayName</key>
+	<string>Coachory</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>coachory</string>
+			</array>
+			<key>CFBundleURLName</key>
+			<string></string>
+		</dict>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Coachory uses the camera to add a client profile photo.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Coachory uses location to align trainer check-in context when needed.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Coachory uses the microphone for training session media when needed.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Coachory uses your photo library to choose a client profile photo.</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Default Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>
